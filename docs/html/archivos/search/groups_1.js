@@ -1,0 +1,5 @@
+var searchData=
+[
+  ['cálculo_20del_20pmv_0',['Sensores y cálculo del PMV',['../group__confort.html',1,'']]],
+  ['configuración_1',['Pines y configuración',['../group__pines.html',1,'']]]
+];
