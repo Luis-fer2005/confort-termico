@@ -1,0 +1,424 @@
+{
+  "version": 1,
+  "author": "Confort termico",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-mega",
+      "id": "mega",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-lcd1602",
+      "id": "lcd",
+      "top": -260,
+      "left": 40,
+      "attrs": {
+        "pins": "full"
+      }
+    },
+    {
+      "type": "wokwi-membrane-keypad",
+      "id": "teclado",
+      "top": -60,
+      "left": 560,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht",
+      "top": 260,
+      "left": -140,
+      "attrs": {
+        "temperature": "24",
+        "humidity": "50"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "lm35_pot",
+      "top": 320,
+      "left": 40,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-photoresistor-sensor",
+      "id": "ldr",
+      "top": 400,
+      "left": 140,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "hall_sw",
+      "top": 300,
+      "left": 420,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-rgb-led",
+      "id": "rgb",
+      "top": -140,
+      "left": -160,
+      "attrs": {
+        "common": "cathode"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_r",
+      "top": -60,
+      "left": -220,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_g",
+      "top": -60,
+      "left": -180,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_b",
+      "top": -60,
+      "left": -140,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "buzzer",
+      "top": -160,
+      "left": -300,
+      "attrs": {
+        "volume": "0.2"
+      }
+    },
+    {
+      "type": "wokwi-relay-module",
+      "id": "rele",
+      "top": 180,
+      "left": -340,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ventilador",
+      "top": 100,
+      "left": -420,
+      "attrs": {
+        "color": "white",
+        "label": "Ventilador"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "servo",
+      "top": 420,
+      "left": -260,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "lcd:VSS",
+      "mega:GND.2",
+      "black",
+      []
+    ],
+    [
+      "lcd:VDD",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "lcd:RW",
+      "mega:GND.2",
+      "black",
+      []
+    ],
+    [
+      "lcd:K",
+      "mega:GND.2",
+      "black",
+      []
+    ],
+    [
+      "lcd:A",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "lcd:RS",
+      "mega:12",
+      "green",
+      []
+    ],
+    [
+      "lcd:E",
+      "mega:11",
+      "green",
+      []
+    ],
+    [
+      "lcd:D4",
+      "mega:5",
+      "green",
+      []
+    ],
+    [
+      "lcd:D5",
+      "mega:4",
+      "green",
+      []
+    ],
+    [
+      "lcd:D6",
+      "mega:3",
+      "green",
+      []
+    ],
+    [
+      "lcd:D7",
+      "mega:2",
+      "green",
+      []
+    ],
+    [
+      "teclado:R1",
+      "mega:30",
+      "orange",
+      []
+    ],
+    [
+      "teclado:R2",
+      "mega:32",
+      "orange",
+      []
+    ],
+    [
+      "teclado:R3",
+      "mega:34",
+      "orange",
+      []
+    ],
+    [
+      "teclado:R4",
+      "mega:36",
+      "orange",
+      []
+    ],
+    [
+      "teclado:C1",
+      "mega:38",
+      "orange",
+      []
+    ],
+    [
+      "teclado:C2",
+      "mega:40",
+      "orange",
+      []
+    ],
+    [
+      "teclado:C3",
+      "mega:42",
+      "orange",
+      []
+    ],
+    [
+      "teclado:C4",
+      "mega:44",
+      "orange",
+      []
+    ],
+    [
+      "dht:VCC",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "dht:GND",
+      "mega:GND.2",
+      "black",
+      []
+    ],
+    [
+      "dht:SDA",
+      "mega:6",
+      "green",
+      []
+    ],
+    [
+      "lm35_pot:VCC",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "lm35_pot:GND",
+      "mega:GND.2",
+      "black",
+      []
+    ],
+    [
+      "lm35_pot:SIG",
+      "mega:A0",
+      "green",
+      []
+    ],
+    [
+      "ldr:VCC",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "ldr:GND",
+      "mega:GND.2",
+      "black",
+      []
+    ],
+    [
+      "ldr:AO",
+      "mega:A1",
+      "green",
+      []
+    ],
+    [
+      "hall_sw:2",
+      "mega:22",
+      "green",
+      []
+    ],
+    [
+      "hall_sw:1",
+      "mega:GND.2",
+      "black",
+      []
+    ],
+    [
+      "rgb:COM",
+      "mega:GND.2",
+      "black",
+      []
+    ],
+    [
+      "rgb:R",
+      "r_r:1",
+      "green",
+      []
+    ],
+    [
+      "r_r:2",
+      "mega:24",
+      "green",
+      []
+    ],
+    [
+      "rgb:G",
+      "r_g:1",
+      "green",
+      []
+    ],
+    [
+      "r_g:2",
+      "mega:26",
+      "green",
+      []
+    ],
+    [
+      "rgb:B",
+      "r_b:1",
+      "green",
+      []
+    ],
+    [
+      "r_b:2",
+      "mega:28",
+      "green",
+      []
+    ],
+    [
+      "buzzer:2",
+      "mega:23",
+      "green",
+      []
+    ],
+    [
+      "buzzer:1",
+      "mega:GND.2",
+      "black",
+      []
+    ],
+    [
+      "rele:VCC",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "rele:GND",
+      "mega:GND.2",
+      "black",
+      []
+    ],
+    [
+      "rele:IN",
+      "mega:25",
+      "green",
+      []
+    ],
+    [
+      "rele:COM",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "rele:NO",
+      "ventilador:A",
+      "green",
+      []
+    ],
+    [
+      "ventilador:C",
+      "mega:GND.2",
+      "black",
+      []
+    ],
+    [
+      "servo:PWM",
+      "mega:8",
+      "green",
+      []
+    ],
+    [
+      "servo:V+",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "servo:GND",
+      "mega:GND.2",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

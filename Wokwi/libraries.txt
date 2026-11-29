@@ -1,0 +1,8 @@
+# Librerías para Wokwi (pestaña "Library Manager" o archivo libraries.txt)
+AsyncTaskLib
+Keypad
+MFRC522
+DHT sensor library
+Adafruit Unified Sensor
+Servo
+LiquidCrystal

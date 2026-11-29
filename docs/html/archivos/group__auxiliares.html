@@ -1,0 +1,416 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Sistema de Confort Térmico: Funciones auxiliares</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Sistema de Confort Térmico<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Control de acceso con RFID y confort térmico con Arduino Mega 2560</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('group__auxiliares.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Funciones auxiliares </div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Utilidades para LCD, LED, temporizadores, EEPROM y PMV.  
+<a href="#details">Más...</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funciones</h2></td></tr>
+<tr class="memitem:gaf751ab5ae966a4bb693b7bfc9a345d95" id="r_gaf751ab5ae966a4bb693b7bfc9a345d95"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#gaf751ab5ae966a4bb693b7bfc9a345d95">apagarTodo</a> ()</td></tr>
+<tr class="memdesc:gaf751ab5ae966a4bb693b7bfc9a345d95"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apaga el LED RGB, buzzer, relé y parpadeo.  <br /></td></tr>
+<tr class="memitem:ga0974c8e392ebe0b72d89dff7bf2db0d2" id="r_ga0974c8e392ebe0b72d89dff7bf2db0d2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga0974c8e392ebe0b72d89dff7bf2db0d2">mostrar</a> (String linea1, String linea2)</td></tr>
+<tr class="memdesc:ga0974c8e392ebe0b72d89dff7bf2db0d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Muestra dos líneas en el LCD.  <br /></td></tr>
+<tr class="memitem:ga53ae3d9296e63494be89e33f6270c29c" id="r_ga53ae3d9296e63494be89e33f6270c29c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga53ae3d9296e63494be89e33f6270c29c">mostrarMensaje</a> (String linea1, String linea2, unsigned long ms)</td></tr>
+<tr class="memdesc:ga53ae3d9296e63494be89e33f6270c29c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Muestra un mensaje temporal; al terminar se llama <a class="el" href="group__tareas.html#ga3f5fb637b779a8fbd6c26abf352cad10" title="Fin de un mensaje temporal: vuelve a la pantalla del estado.">finMensaje()</a>.  <br /></td></tr>
+<tr class="memitem:ga3b628eab87c6764ca38dd1a48e50bde9" id="r_ga3b628eab87c6764ca38dd1a48e50bde9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga3b628eab87c6764ca38dd1a48e50bde9">iniciarParpadeo</a> (int led, unsigned long ms)</td></tr>
+<tr class="memdesc:ga3b628eab87c6764ca38dd1a48e50bde9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inicia el parpadeo de un LED.  <br /></td></tr>
+<tr class="memitem:ga1eb57365aaf18592122640144f84965f" id="r_ga1eb57365aaf18592122640144f84965f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga1eb57365aaf18592122640144f84965f">iniciarTiempo</a> (unsigned long ms)</td></tr>
+<tr class="memdesc:ga1eb57365aaf18592122640144f84965f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inicia el temporizador del estado.  <br /></td></tr>
+<tr class="memitem:ga77a372ba17c1b0a68ebec6227a7bd06e" id="r_ga77a372ba17c1b0a68ebec6227a7bd06e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga77a372ba17c1b0a68ebec6227a7bd06e">iniciarEEPROM</a> ()</td></tr>
+<tr class="memdesc:ga77a372ba17c1b0a68ebec6227a7bd06e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Escribe los usuarios en la EEPROM si todavía no están.  <br /></td></tr>
+<tr class="memitem:ga9b01c5e62329bcc81d319df05ab9ea70" id="r_ga9b01c5e62329bcc81d319df05ab9ea70"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ga9b01c5e62329bcc81d319df05ab9ea70">buscarUsuario</a> (String uid)</td></tr>
+<tr class="memdesc:ga9b01c5e62329bcc81d319df05ab9ea70"><td class="mdescLeft">&#160;</td><td class="mdescRight">Busca la tarjeta en la EEPROM; si la encuentra la deja en <a class="el" href="group__usuarios.html#ga3cb957ac6c5dcedebff294399d4dcf85" title="Usuario de la tarjeta leída.">usuario</a>.  <br /></td></tr>
+<tr class="memitem:gaa261b89c5e980d244318df85ecb75625" id="r_gaa261b89c5e980d244318df85ecb75625"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#gaa261b89c5e980d244318df85ecb75625">puertaAbierta</a> ()</td></tr>
+<tr class="memdesc:gaa261b89c5e980d244318df85ecb75625"><td class="mdescLeft">&#160;</td><td class="mdescRight">Indica si la puerta está abierta, según el sensor de efecto Hall.  <br /></td></tr>
+<tr class="memitem:ga859b2f4209e11e7201ce6af5d8268fb1" id="r_ga859b2f4209e11e7201ce6af5d8268fb1"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#ga859b2f4209e11e7201ce6af5d8268fb1">calcularPMV</a> (float temp, float hum)</td></tr>
+<tr class="memdesc:ga859b2f4209e11e7201ce6af5d8268fb1"><td class="mdescLeft">&#160;</td><td class="mdescRight">PMV por interpolación bilineal en la tabla (igual que el código base).  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descripción detallada</h2>
+<div class="textblock"><p>Utilidades para LCD, LED, temporizadores, EEPROM y PMV. </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentación de funciones</h2>
+<a id="gaf751ab5ae966a4bb693b7bfc9a345d95" name="gaf751ab5ae966a4bb693b7bfc9a345d95"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf751ab5ae966a4bb693b7bfc9a345d95">&#9670;&#160;</a></span>apagarTodo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void apagarTodo </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Apaga el LED RGB, buzzer, relé y parpadeo. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00231">231</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+<a id="ga0974c8e392ebe0b72d89dff7bf2db0d2" name="ga0974c8e392ebe0b72d89dff7bf2db0d2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0974c8e392ebe0b72d89dff7bf2db0d2">&#9670;&#160;</a></span>mostrar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void mostrar </td>
+          <td>(</td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>linea1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>linea2</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Muestra dos líneas en el LCD. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">linea1</td><td>Texto de la primera línea (máximo 16 caracteres). </td></tr>
+    <tr><td class="paramname">linea2</td><td>Texto de la segunda línea (máximo 16 caracteres). </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00245">245</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+<a id="ga53ae3d9296e63494be89e33f6270c29c" name="ga53ae3d9296e63494be89e33f6270c29c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga53ae3d9296e63494be89e33f6270c29c">&#9670;&#160;</a></span>mostrarMensaje()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void mostrarMensaje </td>
+          <td>(</td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>linea1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>linea2</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned long</td>          <td class="paramname"><span class="paramname"><em>ms</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Muestra un mensaje temporal; al terminar se llama <a class="el" href="group__tareas.html#ga3f5fb637b779a8fbd6c26abf352cad10" title="Fin de un mensaje temporal: vuelve a la pantalla del estado.">finMensaje()</a>. </p>
+<p>Mientras el mensaje está activo, <a class="el" href="group__entradas.html#gadea8ff7b6ae7d459903b92fd36eeedbb" title="Devuelve la entrada según el estado actual.">readInput()</a> devuelve <a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090a3b5ff0185565430b2a3082e627caff61" title="No pasó nada en esta vuelta.">Ninguna</a> para que alcance a leerse. </p><dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">linea1</td><td>Texto de la primera línea. </td></tr>
+    <tr><td class="paramname">linea2</td><td>Texto de la segunda línea. </td></tr>
+    <tr><td class="paramname">ms</td><td>Duración del mensaje en milisegundos. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00261">261</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+<a id="ga3b628eab87c6764ca38dd1a48e50bde9" name="ga3b628eab87c6764ca38dd1a48e50bde9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3b628eab87c6764ca38dd1a48e50bde9">&#9670;&#160;</a></span>iniciarParpadeo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void iniciarParpadeo </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>led</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned long</td>          <td class="paramname"><span class="paramname"><em>ms</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Inicia el parpadeo de un LED. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">led</td><td>Pin del color que parpadea (<a class="el" href="group__pines.html#ga31e20330f8ce94e0dd10b005a15c5898" title="LED RGB: pata roja (R).">LED_RED</a>, <a class="el" href="group__pines.html#gaca338dbd19d7940923334629f6e5f3b7" title="LED RGB: pata verde (G), acceso permitido.">LED_GREEN</a> o <a class="el" href="group__pines.html#gae2e40566d27689f8581d7b0f12271d45" title="LED RGB: pata azul (B).">LED_BLUE</a>). </td></tr>
+    <tr><td class="paramname">ms</td><td>Tiempo entre cambios, en milisegundos. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00272">272</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+<a id="ga1eb57365aaf18592122640144f84965f" name="ga1eb57365aaf18592122640144f84965f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1eb57365aaf18592122640144f84965f">&#9670;&#160;</a></span>iniciarTiempo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void iniciarTiempo </td>
+          <td>(</td>
+          <td class="paramtype">unsigned long</td>          <td class="paramname"><span class="paramname"><em>ms</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Inicia el temporizador del estado. </p>
+<p>Al terminar, <a class="el" href="group__tareas.html#gaaafda8925bec75367e739edb9c6a938e" title="Terminó el tiempo del estado actual.">finTiempo()</a> pone <a class="el" href="group__confort.html#ga46f30187e449491126c58ad2fa434bbf" title="true cuando terminó el tiempo del estado (lo pone finTiempo())">tiempoCumplido</a> en true y <a class="el" href="group__entradas.html#gadea8ff7b6ae7d459903b92fd36eeedbb" title="Devuelve la entrada según el estado actual.">readInput()</a> devuelve <a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090a71505e554bb76a301eb8d19ad3e70207" title="Terminó el tiempo del estado (6 s o 30 s).">TiempoCumplido</a>. </p><dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ms</td><td>Duración en milisegundos (6000 para actuadores, 30000 para bloqueo). </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00285">285</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+<a id="ga77a372ba17c1b0a68ebec6227a7bd06e" name="ga77a372ba17c1b0a68ebec6227a7bd06e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga77a372ba17c1b0a68ebec6227a7bd06e">&#9670;&#160;</a></span>iniciarEEPROM()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void iniciarEEPROM </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Escribe los usuarios en la EEPROM si todavía no están. </p>
+<p>Si el byte 0 ya vale <a class="el" href="group__usuarios.html#ga37bfa35d99e5151f9fc03b0ac6fb1778" title="Indica que la EEPROM ya tiene los usuarios.">EEPROM_MARCA</a> no hace nada; si no, graba <a class="el" href="group__usuarios.html#ga39e2988da556dfaaf18cc8d37feed6b2" title="Usuarios que se escriben en la EEPROM la primera vez.">USUARIOS</a> desde el byte 1 y luego escribe la marca. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00297">297</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+<a id="ga9b01c5e62329bcc81d319df05ab9ea70" name="ga9b01c5e62329bcc81d319df05ab9ea70"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9b01c5e62329bcc81d319df05ab9ea70">&#9670;&#160;</a></span>buscarUsuario()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool buscarUsuario </td>
+          <td>(</td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>uid</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Busca la tarjeta en la EEPROM; si la encuentra la deja en <a class="el" href="group__usuarios.html#ga3cb957ac6c5dcedebff294399d4dcf85" title="Usuario de la tarjeta leída.">usuario</a>. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">uid</td><td>UID de la tarjeta en hexadecimal y mayúsculas (por ejemplo "F3AF2B27"). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Devuelve</dt><dd>true si la tarjeta está registrada; false si no. </dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00308">308</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+<a id="gaa261b89c5e980d244318df85ecb75625" name="gaa261b89c5e980d244318df85ecb75625"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa261b89c5e980d244318df85ecb75625">&#9670;&#160;</a></span>puertaAbierta()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool puertaAbierta </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Indica si la puerta está abierta, según el sensor de efecto Hall. </p>
+<p>Con el imán cerca (puerta cerrada) el sensor pone su salida en LOW; sin imán, el INPUT_PULLUP la deja en HIGH. </p><dl class="section return"><dt>Devuelve</dt><dd>true si el imán no está cerca del sensor (puerta abierta). </dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00324">324</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+<a id="ga859b2f4209e11e7201ce6af5d8268fb1" name="ga859b2f4209e11e7201ce6af5d8268fb1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga859b2f4209e11e7201ce6af5d8268fb1">&#9670;&#160;</a></span>calcularPMV()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float calcularPMV </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>temp</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>hum</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>PMV por interpolación bilineal en la tabla (igual que el código base). </p>
+<p>Busca los 4 puntos de <a class="el" href="group__confort.html#ga3e60c2dae6b0c4ec9c31fd4d321e03b9" title="Valores de PMV para cada par [temperatura][humedad] de la tabla.">pmvLUT</a> más cercanos y calcula un promedio ponderado. Fuera de la tabla (20–28 °C, 40–70 %) usa el valor del borde. </p><dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">temp</td><td>Temperatura en °C. </td></tr>
+    <tr><td class="paramname">hum</td><td>Humedad relativa en %. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Devuelve</dt><dd>PMV estimado (negativo = frío, positivo = calor). </dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00337">337</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>
