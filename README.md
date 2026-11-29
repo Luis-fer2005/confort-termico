@@ -38,4 +38,4 @@ Arduino Mega 2560 · LCD 16x2 · lector RFID RC522 · teclado 4x4 · DHT11 · LM
 3. Seleccione la placa **Arduino Mega or Mega 2560** y pulse **Subir**.
 4. Abra el monitor serie a **9600 baudios** y acerque una tarjeta.
 
-📄 La documentación completa del proyecto se entrega aparte.
+
