@@ -37,5 +37,7 @@ Arduino Mega 2560 · LCD 16x2 · lector RFID RC522 · teclado 4x4 · DHT11 · LM
 2. Abra `ConfortTermico/ConfortTermico.ino`.
 3. Seleccione la placa **Arduino Mega or Mega 2560** y pulse **Subir**.
 4. Abra el monitor serie a **9600 baudios** y acerque una tarjeta.
-
+## Video de evidencia de funcionamiento
+Video con las pruebas de funcionamiento del sistema:
+[Ver video en YouTube] https://youtube.com/shorts/VTMCd_02YSI?si=Xki24NSJAVyFOAvW
 
