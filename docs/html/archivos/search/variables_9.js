@@ -1,6 +1,5 @@
 var searchData=
 [
-  ['uid_0',['uid',['../struct_usuario.html#ab337ebeec8f5d73a18f5730f590d9ed1',1,'Usuario']]],
-  ['usuario_1',['usuario',['../group__usuarios.html#ga3cb957ac6c5dcedebff294399d4dcf85',1,'ConfortTermico.ino']]],
-  ['usuarios_2',['USUARIOS',['../group__usuarios.html#ga39e2988da556dfaaf18cc8d37feed6b2',1,'ConfortTermico.ino']]]
+  ['salavaciapendiente_0',['salaVaciaPendiente',['../group__confort.html#ga611770a3ffa2961740c14fbb15dfefd4',1,'ConfortTermico.ino']]],
+  ['servomotor_1',['servomotor',['../group__objetos.html#ga78e079c658bb74084cba1f05475e9c0a',1,'ConfortTermico.ino']]]
 ];

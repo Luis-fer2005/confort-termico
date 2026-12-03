@@ -3,12 +3,12 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>Sistema de Confort Térmico: Lectura de entradas</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
-<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -35,47 +35,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Generado por Doxygen 1.18.0 -->
+<!-- Generado por Doxygen 1.15.0 -->
 <script type="text/javascript">
-let searchBox = new SearchBox("searchBox", "search/",'.html');
+var searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded', codefold.init);
-</script>
-<script type="application/json" id="doxygen-config">
-{
-  "relPath": "",
-  "generateTreeView": true,
-  "searchEngine": true,
-  "serverBasedSearch": false,
-  "disableIndex": false,
-  "dynamicMenus": true,
-  "fullSidebar": false
-}
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<div id="main-nav-mobile">
-<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
-<label class="main-menu-btn" for="main-menu-state">
-<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
-<span id="searchBoxPos1"></span>
-</div>
-</div><!-- main-nav-mobile -->
-<div id="main-nav">
-  <ul class="sm sm-dox" id="main-menu">
-    <li id="searchBoxPos2">
-        <div id="MSearchBox" class="MSearchBoxInactive">
-        <span class="left">
-          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
-          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"/>
-          </span><span class="right">
-            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
-          </span>
-        </div>
-    </li>
-  </ul>
-</div><!-- main-nav -->
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Buscar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -83,16 +58,20 @@ document.addEventListener('DOMContentLoaded', codefold.init);
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" class="ui-resizable-handle">
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded',() => { initNavTree('group__entradas.html','',''); });
+$(function(){initNavTree('group__entradas.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow">
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -119,18 +98,18 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('group__entrada
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Funciones</h2></td></tr>
-<tr class="memitem:ga4e44fad9f5bc5be9c1304fa9f5be485f" id="r_ga4e44fad9f5bc5be9c1304fa9f5be485f"><td class="memItemLeft"><a class="el" href="group__fsm.html#ga080a822f0093973313bd644e517a5090">Input</a>&#160;</td><td class="memItemRight"><a class="el" href="#ga4e44fad9f5bc5be9c1304fa9f5be485f">leerTarjeta</a> ()</td></tr>
-<tr class="memdesc:ga4e44fad9f5bc5be9c1304fa9f5be485f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lector RFID: busca la tarjeta en la EEPROM.  <br /></td></tr>
-<tr class="memitem:gaff52d954a3a26c0dfb1983883fbb99bb" id="r_gaff52d954a3a26c0dfb1983883fbb99bb"><td class="memItemLeft"><a class="el" href="group__fsm.html#ga080a822f0093973313bd644e517a5090">Input</a>&#160;</td><td class="memItemRight"><a class="el" href="#gaff52d954a3a26c0dfb1983883fbb99bb">leerClave</a> ()</td></tr>
+<tr class="memitem:ga4e44fad9f5bc5be9c1304fa9f5be485f" id="r_ga4e44fad9f5bc5be9c1304fa9f5be485f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__fsm.html#ga080a822f0093973313bd644e517a5090">Input</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4e44fad9f5bc5be9c1304fa9f5be485f">leerTarjeta</a> ()</td></tr>
+<tr class="memdesc:ga4e44fad9f5bc5be9c1304fa9f5be485f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lector RFID con la sala vacía: busca la tarjeta en la EEPROM.  <br /></td></tr>
+<tr class="memitem:gaff52d954a3a26c0dfb1983883fbb99bb" id="r_gaff52d954a3a26c0dfb1983883fbb99bb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__fsm.html#ga080a822f0093973313bd644e517a5090">Input</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaff52d954a3a26c0dfb1983883fbb99bb">leerClave</a> ()</td></tr>
 <tr class="memdesc:gaff52d954a3a26c0dfb1983883fbb99bb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Teclado: arma la clave y la compara con la del usuario al pulsar '#'.  <br /></td></tr>
-<tr class="memitem:ga1846f250dc984febfc5e5b9abb58aab4" id="r_ga1846f250dc984febfc5e5b9abb58aab4"><td class="memItemLeft"><a class="el" href="group__fsm.html#ga080a822f0093973313bd644e517a5090">Input</a>&#160;</td><td class="memItemRight"><a class="el" href="#ga1846f250dc984febfc5e5b9abb58aab4">leerCondiciones</a> ()</td></tr>
-<tr class="memdesc:ga1846f250dc984febfc5e5b9abb58aab4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clasifica la última lectura según los límites del usuario.  <br /></td></tr>
-<tr class="memitem:gadea8ff7b6ae7d459903b92fd36eeedbb" id="r_gadea8ff7b6ae7d459903b92fd36eeedbb"><td class="memItemLeft"><a class="el" href="group__fsm.html#ga080a822f0093973313bd644e517a5090">Input</a>&#160;</td><td class="memItemRight"><a class="el" href="#gadea8ff7b6ae7d459903b92fd36eeedbb">readInput</a> ()</td></tr>
+<tr class="memitem:ga1846f250dc984febfc5e5b9abb58aab4" id="r_ga1846f250dc984febfc5e5b9abb58aab4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__fsm.html#ga080a822f0093973313bd644e517a5090">Input</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga1846f250dc984febfc5e5b9abb58aab4">leerCondiciones</a> ()</td></tr>
+<tr class="memdesc:ga1846f250dc984febfc5e5b9abb58aab4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clasifica la última lectura según los límites de los presentes.  <br /></td></tr>
+<tr class="memitem:gadea8ff7b6ae7d459903b92fd36eeedbb" id="r_gadea8ff7b6ae7d459903b92fd36eeedbb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__fsm.html#ga080a822f0093973313bd644e517a5090">Input</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gadea8ff7b6ae7d459903b92fd36eeedbb">readInput</a> ()</td></tr>
 <tr class="memdesc:gadea8ff7b6ae7d459903b92fd36eeedbb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Devuelve la entrada según el estado actual.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descripción detallada</h2>
-<div class="textblock"><p>Funciones que convierten la tarjeta, el teclado y los sensores en una <a class="el" href="group__fsm.html#ga080a822f0093973313bd644e517a5090" title="Entradas que provocan las transiciones.">Input</a>. </p>
-</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentación de funciones</h2>
+<p>Funciones que convierten la tarjeta, el teclado y los sensores en una <a class="el" href="group__fsm.html#ga080a822f0093973313bd644e517a5090" title="Entradas que provocan las transiciones.">Input</a>. </p>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentación de funciones</h2>
 <a id="ga4e44fad9f5bc5be9c1304fa9f5be485f" name="ga4e44fad9f5bc5be9c1304fa9f5be485f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga4e44fad9f5bc5be9c1304fa9f5be485f">&#9670;&#160;</a></span>leerTarjeta()</h2>
 
@@ -146,10 +125,10 @@ Funciones</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Lector RFID: busca la tarjeta en la EEPROM. </p>
-<p>Arma el UID en hexadecimal y mayúsculas y lo imprime en el monitor serie como "RFID: XXXXXXXX" (sirve para registrar tarjetas nuevas). </p><dl class="section return"><dt>Devuelve</dt><dd><a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090ad201cecd8448ec239ee3705fc141c560" title="Tarjeta registrada en EEPROM.">TarjetaValida</a>, <a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090a3d5355a7172bd62fdc7b0816a315d402" title="Tarjeta no registrada.">TarjetaInvalida</a> o <a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090a3b5ff0185565430b2a3082e627caff61" title="No pasó nada en esta vuelta.">Ninguna</a> si no hay tarjeta. </dd></dl>
+<p>Lector RFID con la sala vacía: busca la tarjeta en la EEPROM. </p>
+<p>Si está registrada deja sus datos en <a class="el" href="group__usuarios.html#ga3cb957ac6c5dcedebff294399d4dcf85" title="Usuario de la tarjeta leída en ESPERA_TARJETA (primera persona).">usuario</a> e <a class="el" href="group__usuarios.html#ga00767c587ea0c41c30422cd6352d84c3" title="Posición de usuario en la EEPROM.">idxUsuario</a>. </p><dl class="section return"><dt>Devuelve</dt><dd><a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090ad201cecd8448ec239ee3705fc141c560" title="Tarjeta registrada en EEPROM.">TarjetaValida</a>, <a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090a3d5355a7172bd62fdc7b0816a315d402" title="Tarjeta no registrada.">TarjetaInvalida</a> o <a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090a3b5ff0185565430b2a3082e627caff61" title="No pasó nada en esta vuelta.">Ninguna</a> si no hay tarjeta. </dd></dl>
 
-<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00627">627</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00913">913</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
 
 </div>
 </div>
@@ -169,9 +148,9 @@ Funciones</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Teclado: arma la clave y la compara con la del usuario al pulsar '#'. </p>
-<p>Teclas: '0'–'9' agregan un dígito (máximo 4, se muestran como '<em>'), '</em>' borra lo escrito, 'D' cancela y '#' compara la clave. </p><dl class="section return"><dt>Devuelve</dt><dd><a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090a726c04f09eb02920d21155592c46fc3d" title="&#39;#&#39; con la clave del usuario">ClaveCorrecta</a>, <a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090a4da3d12d892421556e72d2d7fd3f9a1e" title="&#39;#&#39; con clave errada (intentos &lt; 3)">ClaveIncorrecta</a>, <a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090adb20a5595e2b4980aca00aab3b9ce17c" title="&#39;#&#39; con clave errada por tercera vez">TercerIntento</a>, <a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090a8334311174f270f51c8ae0d65b7494a0" title="&#39;D&#39; para cerrar la sesión">TeclaD</a> o <a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090a3b5ff0185565430b2a3082e627caff61" title="No pasó nada en esta vuelta.">Ninguna</a>. </dd></dl>
+<p>Teclas: '0'–'9' agregan un dígito (máximo 4, se muestran como '<em>'), '</em>' borra lo escrito, 'D' cancela y '#' compara la clave. </p><dl class="section return"><dt>Devuelve</dt><dd><a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090a726c04f09eb02920d21155592c46fc3d" title="&#39;#&#39; con la clave del usuario">ClaveCorrecta</a>, <a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090a4da3d12d892421556e72d2d7fd3f9a1e" title="&#39;#&#39; con clave errada (intentos &lt; 3)">ClaveIncorrecta</a>, <a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090adb20a5595e2b4980aca00aab3b9ce17c" title="&#39;#&#39; con clave errada por tercera vez">TercerIntento</a>, <a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090a8334311174f270f51c8ae0d65b7494a0" title="&#39;D&#39; (cancelar clave o desocupar la sala) o salió la última persona">TeclaD</a> o <a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090a3b5ff0185565430b2a3082e627caff61" title="No pasó nada en esta vuelta.">Ninguna</a>. </dd></dl>
 
-<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00649">649</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00931">931</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
 
 </div>
 </div>
@@ -190,10 +169,10 @@ Funciones</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Clasifica la última lectura según los límites del usuario. </p>
-<p>Orden de revisión: tecla 'D', alarma (3 lecturas &gt; 30 °C), puerta abierta (no climatiza), PMV alto y PMV bajo. </p><dl class="section return"><dt>Devuelve</dt><dd><a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090a8334311174f270f51c8ae0d65b7494a0" title="&#39;D&#39; para cerrar la sesión">TeclaD</a>, <a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090a83c5642215b401136b05d5402cb042ff" title="3 lecturas seguidas con T &gt; 30 °C">TempCritica</a>, <a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090a69d752d0a47ab3b19f7edc625c0a44a4" title="PMV &gt; pmvAlto del usuario.">PmvAlto</a>, <a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090a323510b69cd0578c06abf52e585dc223" title="PMV &lt; pmvBajo del usuario.">PmvBajo</a> o <a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090a3b5ff0185565430b2a3082e627caff61" title="No pasó nada en esta vuelta.">Ninguna</a>. </dd></dl>
+<p>Clasifica la última lectura según los límites de los presentes. </p>
+<p>Orden de revisión: sala vacía (pendiente de PMV_ALTO / PMV_BAJO, o por <a class="el" href="group__ocupacion.html#ga9afab5933ff32cf3338edaa7256b312f" title="Atiende la tarjeta y el teclado mientras la sala está ocupada.">atenderSala()</a>), alarma (3 lecturas &gt; 30 °C), puerta abierta (no climatiza), modo ahorro por poca luz (no climatiza), PMV alto y PMV bajo. La alarma va antes que la puerta y la luz para que la seguridad siempre se revise. </p><dl class="section return"><dt>Devuelve</dt><dd><a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090a8334311174f270f51c8ae0d65b7494a0" title="&#39;D&#39; (cancelar clave o desocupar la sala) o salió la última persona">TeclaD</a>, <a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090a83c5642215b401136b05d5402cb042ff" title="3 lecturas seguidas con T &gt; 30 °C">TempCritica</a>, <a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090a69d752d0a47ab3b19f7edc625c0a44a4" title="PMV &gt; limiteAlto de los presentes.">PmvAlto</a>, <a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090a323510b69cd0578c06abf52e585dc223" title="PMV &lt; limiteBajo de los presentes.">PmvBajo</a> o <a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090a3b5ff0185565430b2a3082e627caff61" title="No pasó nada en esta vuelta.">Ninguna</a>. </dd></dl>
 
-<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00676">676</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00960">960</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
 
 </div>
 </div>
@@ -213,9 +192,10 @@ Funciones</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Devuelve la entrada según el estado actual. </p>
-<p>Mientras se muestra un mensaje temporal devuelve <a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090a3b5ff0185565430b2a3082e627caff61" title="No pasó nada en esta vuelta.">Ninguna</a>. </p><dl class="section return"><dt>Devuelve</dt><dd>La entrada que revisan las transiciones en StateMachine::Update(). </dd></dl>
+<p>Mientras se muestra un mensaje temporal devuelve <a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090a3b5ff0185565430b2a3082e627caff61" title="No pasó nada en esta vuelta.">Ninguna</a>.</p>
+<p>En PMV_ALTO y PMV_BAJO también se atienden las entradas y salidas de personas (<a class="el" href="group__ocupacion.html#ga9afab5933ff32cf3338edaa7256b312f" title="Atiende la tarjeta y el teclado mientras la sala está ocupada.">atenderSala()</a>). Si la sala queda vacía, el actuador termina de inmediato (<a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090a71505e554bb76a301eb8d19ad3e70207" title="Terminó el tiempo del estado (6 s o 30 s).">TiempoCumplido</a>) y <a class="el" href="group__confort.html#ga611770a3ffa2961740c14fbb15dfefd4" title="true si la sala quedó vacía con el ventilador o el servo activo">salaVaciaPendiente</a> queda en true; al llegar a MONITOR, <a class="el" href="#ga1846f250dc984febfc5e5b9abb58aab4" title="Clasifica la última lectura según los límites de los presentes.">leerCondiciones()</a> devuelve <a class="el" href="group__fsm.html#gga080a822f0093973313bd644e517a5090a8334311174f270f51c8ae0d65b7494a0" title="&#39;D&#39; (cancelar clave o desocupar la sala) o salió la última persona">TeclaD</a> y se vuelve a ESPERA_TARJETA. Así se usan las mismas 14 transiciones del diagrama. </p><dl class="section return"><dt>Devuelve</dt><dd>La entrada que revisan las transiciones en StateMachine::Update(). </dd></dl>
 
-<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00693">693</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00988">988</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
 
 </div>
 </div>
@@ -232,7 +212,7 @@ Funciones</h2></td></tr>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

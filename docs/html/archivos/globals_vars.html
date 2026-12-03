@@ -3,12 +3,12 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>Sistema de Confort Térmico: Miembros de los archivos</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
-<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -35,47 +35,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Generado por Doxygen 1.18.0 -->
+<!-- Generado por Doxygen 1.15.0 -->
 <script type="text/javascript">
-let searchBox = new SearchBox("searchBox", "search/",'.html');
+var searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded', codefold.init);
-</script>
-<script type="application/json" id="doxygen-config">
-{
-  "relPath": "",
-  "generateTreeView": true,
-  "searchEngine": true,
-  "serverBasedSearch": false,
-  "disableIndex": false,
-  "dynamicMenus": true,
-  "fullSidebar": false
-}
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<div id="main-nav-mobile">
-<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
-<label class="main-menu-btn" for="main-menu-state">
-<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
-<span id="searchBoxPos1"></span>
-</div>
-</div><!-- main-nav-mobile -->
-<div id="main-nav">
-  <ul class="sm sm-dox" id="main-menu">
-    <li id="searchBoxPos2">
-        <div id="MSearchBox" class="MSearchBoxInactive">
-        <span class="left">
-          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
-          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"/>
-          </span><span class="right">
-            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
-          </span>
-        </div>
-    </li>
-  </ul>
-</div><!-- main-nav -->
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Buscar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -83,16 +58,20 @@ document.addEventListener('DOMContentLoaded', codefold.init);
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" class="ui-resizable-handle">
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded',() => { initNavTree('globals_vars.html','',''); });
+$(function(){initNavTree('globals_vars.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow">
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -110,32 +89,87 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('globals_vars.h
 </div>
 
 <div class="contents">
-<div class="textblock">Lista de todas las variables con enlaces a los archivos a los que corresponden:</div><br/>
-<div class="qindex"><a class="qindex" href="#index_c">C</a><div class="alphasepar"></div><a class="qindex" href="#index_h">H</a><div class="alphasepar"></div><a class="qindex" href="#index_i">I</a><div class="alphasepar"></div><a class="qindex" href="#index_k">K</a><div class="alphasepar"></div><a class="qindex" href="#index_l">L</a><div class="alphasepar"></div><a class="qindex" href="#index_p">P</a><div class="alphasepar"></div><a class="qindex" href="#index_r">R</a><div class="alphasepar"></div><a class="qindex" href="#index_s">S</a><div class="alphasepar"></div><a class="qindex" href="#index_t">T</a><div class="alphasepar"></div><a class="qindex" href="#index_u">U</a></div>
-<ul>
+<div class="textblock">Lista de todas las variables con enlaces a los archivos a los que corresponden:</div>
+
+<h3 class="doxsection"><a id="index_c" name="index_c"></a>- c -</h3><ul>
 <li>claveIngresada&#160;:&#160;<a class="el" href="group__usuarios.html#gaf975304e4a7adde6162bd5a6df1893c3">ConfortTermico.ino</a></li>
+<li>claveNuevo&#160;:&#160;<a class="el" href="group__ocupacion.html#gaefeb3d2a9d50f2c13867ec783154e578">ConfortTermico.ino</a></li>
 <li>colPins&#160;:&#160;<a class="el" href="group__objetos.html#gaa9fece7b062124080e4b2976f9a8b675">ConfortTermico.ino</a></li>
 <li>COLS&#160;:&#160;<a class="el" href="group__objetos.html#gaefd90f1160eaa105bc910d4d7c46b815">ConfortTermico.ino</a></li>
+</ul>
+
+
+<h3 class="doxsection"><a id="index_d" name="index_d"></a>- d -</h3><ul>
+<li>despedida&#160;:&#160;<a class="el" href="group__ocupacion.html#gac36af8043221e74d313f6339b860c32c">ConfortTermico.ino</a></li>
+</ul>
+
+
+<h3 class="doxsection"><a id="index_h" name="index_h"></a>- h -</h3><ul>
 <li>humedad&#160;:&#160;<a class="el" href="group__confort.html#ga34280c09711b9f4f72211e5c467b57bf">ConfortTermico.ino</a></li>
 <li>humLUT&#160;:&#160;<a class="el" href="group__confort.html#gad3171b6764a47b960af90b9b098d81ba">ConfortTermico.ino</a></li>
+</ul>
+
+
+<h3 class="doxsection"><a id="index_i" name="index_i"></a>- i -</h3><ul>
+<li>idxNuevo&#160;:&#160;<a class="el" href="group__ocupacion.html#gae68e5f85fba896df9cdca4daa3615d3b">ConfortTermico.ino</a></li>
+<li>idxUsuario&#160;:&#160;<a class="el" href="group__usuarios.html#ga00767c587ea0c41c30422cd6352d84c3">ConfortTermico.ino</a></li>
 <li>input&#160;:&#160;<a class="el" href="group__fsm.html#gad4db59ccea8946af2bb70f8269e99eeb">ConfortTermico.ino</a></li>
 <li>intentosFallidos&#160;:&#160;<a class="el" href="group__usuarios.html#ga35c6d852422d51628a060ad8f323746e">ConfortTermico.ino</a></li>
+<li>intentosNuevo&#160;:&#160;<a class="el" href="group__ocupacion.html#gae9c3baf9b233c38ac97e8b9797f9d993">ConfortTermico.ino</a></li>
+</ul>
+
+
+<h3 class="doxsection"><a id="index_k" name="index_k"></a>- k -</h3><ul>
 <li>keypad&#160;:&#160;<a class="el" href="group__objetos.html#ga0e6c3cc7e8c762ab0ca1fa2296d7bbfe">ConfortTermico.ino</a></li>
 <li>keys&#160;:&#160;<a class="el" href="group__objetos.html#ga856e873a1d14012d57ddb813c4a1e40a">ConfortTermico.ino</a></li>
+</ul>
+
+
+<h3 class="doxsection"><a id="index_l" name="index_l"></a>- l -</h3><ul>
 <li>lecturaNueva&#160;:&#160;<a class="el" href="group__confort.html#ga946e9d221c30f95d173b80b633c7fb5b">ConfortTermico.ino</a></li>
 <li>lecturasAltas&#160;:&#160;<a class="el" href="group__confort.html#ga0a9921c766b315ed197696fe8a4b238d">ConfortTermico.ino</a></li>
 <li>ledParpadeo&#160;:&#160;<a class="el" href="group__tareas.html#gae2f7928c5b45ba18e8f1786957fa20c2">ConfortTermico.ino</a></li>
+<li>limiteAlto&#160;:&#160;<a class="el" href="group__ocupacion.html#gae37d4d67e052e5b5dc34c56501dbb664">ConfortTermico.ino</a></li>
+<li>limiteBajo&#160;:&#160;<a class="el" href="group__ocupacion.html#ga9e0b0ab81f7980a3b562bf709e9a9361">ConfortTermico.ino</a></li>
 <li>luz&#160;:&#160;<a class="el" href="group__confort.html#ga361d9560a5d2b91fded39e22d14764e4">ConfortTermico.ino</a></li>
+</ul>
+
+
+<h3 class="doxsection"><a id="index_n" name="index_n"></a>- n -</h3><ul>
+<li>nuevo&#160;:&#160;<a class="el" href="group__ocupacion.html#ga6e3b56a04a1cc4a502950f2f8f745951">ConfortTermico.ino</a></li>
+</ul>
+
+
+<h3 class="doxsection"><a id="index_p" name="index_p"></a>- p -</h3><ul>
+<li>personasDentro&#160;:&#160;<a class="el" href="group__ocupacion.html#ga56b0228c00ba309d550ed68f36d30cf0">ConfortTermico.ino</a></li>
 <li>pmv&#160;:&#160;<a class="el" href="group__confort.html#gaff381a7259773b6beefe13660426e997">ConfortTermico.ino</a></li>
 <li>pmvLUT&#160;:&#160;<a class="el" href="group__confort.html#ga3e60c2dae6b0c4ec9c31fd4d321e03b9">ConfortTermico.ino</a></li>
+<li>presente&#160;:&#160;<a class="el" href="group__ocupacion.html#ga7ca500b4cdecf42959a1cb2e3acd2151">ConfortTermico.ino</a></li>
+</ul>
+
+
+<h3 class="doxsection"><a id="index_r" name="index_r"></a>- r -</h3><ul>
 <li>rowPins&#160;:&#160;<a class="el" href="group__objetos.html#ga6d6753e0ae098b31e2f84d4024e361cf">ConfortTermico.ino</a></li>
 <li>ROWS&#160;:&#160;<a class="el" href="group__objetos.html#ga829655a147df70dd4cc94eae40a2204e">ConfortTermico.ino</a></li>
+</ul>
+
+
+<h3 class="doxsection"><a id="index_s" name="index_s"></a>- s -</h3><ul>
+<li>salaVaciaPendiente&#160;:&#160;<a class="el" href="group__confort.html#ga611770a3ffa2961740c14fbb15dfefd4">ConfortTermico.ino</a></li>
 <li>servomotor&#160;:&#160;<a class="el" href="group__objetos.html#ga78e079c658bb74084cba1f05475e9c0a">ConfortTermico.ino</a></li>
+</ul>
+
+
+<h3 class="doxsection"><a id="index_t" name="index_t"></a>- t -</h3><ul>
 <li>temperatura&#160;:&#160;<a class="el" href="group__confort.html#ga8347aeb522c9e13e9f376640fad780e7">ConfortTermico.ino</a></li>
 <li>tempLUT&#160;:&#160;<a class="el" href="group__confort.html#gaa63116e0bd6784f34384018a76a07529">ConfortTermico.ino</a></li>
 <li>tiempoCumplido&#160;:&#160;<a class="el" href="group__confort.html#ga46f30187e449491126c58ad2fa434bbf">ConfortTermico.ino</a></li>
+</ul>
+
+
+<h3 class="doxsection"><a id="index_u" name="index_u"></a>- u -</h3><ul>
 <li>usuario&#160;:&#160;<a class="el" href="group__usuarios.html#ga3cb957ac6c5dcedebff294399d4dcf85">ConfortTermico.ino</a></li>
-<li>USUARIOS&#160;:&#160;<a class="el" href="group__usuarios.html#ga39e2988da556dfaaf18cc8d37feed6b2">ConfortTermico.ino</a></li>
+<li>USUARIOS&#160;:&#160;<a class="el" href="group__usuarios.html#ga66f72355d54400f0fc4f852d5e0fcf35">ConfortTermico.ino</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->
@@ -143,7 +177,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('globals_vars.h
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

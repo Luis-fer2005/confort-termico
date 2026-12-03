@@ -1,6 +1,5 @@
 var searchData=
 [
-  ['y_20cálculo_20del_20pmv_0',['Sensores y cálculo del PMV',['../group__confort.html',1,'']]],
-  ['y_20configuración_1',['Pines y configuración',['../group__pines.html',1,'']]],
-  ['y_20eeprom_2',['Usuarios y EEPROM',['../group__usuarios.html',1,'']]]
+  ['vaciarsala_0',['vaciarSala',['../group__ocupacion.html#ga662edf074091700a6c614ebbb9bc3a91',1,'ConfortTermico.ino']]],
+  ['varias_20personas_1',['Ocupación de la sala (varias personas)',['../group__ocupacion.html',1,'']]]
 ];

@@ -31,11 +31,11 @@ var NAVTREE =
       [ "🧰 Componentes", "index.html#autotoc_md3", null ],
       [ "🚀 Cómo usarlo", "index.html#autotoc_md4", null ]
     ] ],
-    [ "Diagramas", "diagramas.html", [
-      [ "Máquina de estados", "diagramas.html#autotoc_md5", null ],
-      [ "Diagrama de flujo", "diagramas.html#autotoc_md6", null ]
+    [ "Diagramas del sistema", "diagramas.html", [
+      [ "Máquina de estados", "diagramas.html#diag_estados", null ],
+      [ "Diagrama de flujo", "diagramas.html#diag_flujo", null ]
     ] ],
-    [ "Temas", "topics.html", "topics" ],
+    [ "Topics", "topics.html", "topics" ],
     [ "Clases", "annotated.html", [
       [ "Lista de clases", "annotated.html", "annotated_dup" ],
       [ "Índice de clases", "classes.html", null ],
@@ -60,9 +60,9 @@ var NAVTREE =
 
 var NAVTREEINDEX =
 [
-"_confort_termico_8ino.html"
+"ConfortTermico_8ino.html"
 ];
 
-const SYNCONMSG = 'pulsar para deshabilitar sincronización';
-const SYNCOFFMSG = 'pulsar para habilitar sincronización';
-const LISTOFALLMEMBERS = 'Lista de todos los miembros';
+var SYNCONMSG = 'pulsar para deshabilitar sincronización';
+var SYNCOFFMSG = 'pulsar para habilitar sincronización';
+var LISTOFALLMEMBERS = 'Lista de todos los miembros';

@@ -3,12 +3,12 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>Sistema de Confort Térmico: Objetos de los periféricos</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
-<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -35,47 +35,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Generado por Doxygen 1.18.0 -->
+<!-- Generado por Doxygen 1.15.0 -->
 <script type="text/javascript">
-let searchBox = new SearchBox("searchBox", "search/",'.html');
+var searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded', codefold.init);
-</script>
-<script type="application/json" id="doxygen-config">
-{
-  "relPath": "",
-  "generateTreeView": true,
-  "searchEngine": true,
-  "serverBasedSearch": false,
-  "disableIndex": false,
-  "dynamicMenus": true,
-  "fullSidebar": false
-}
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<div id="main-nav-mobile">
-<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
-<label class="main-menu-btn" for="main-menu-state">
-<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
-<span id="searchBoxPos1"></span>
-</div>
-</div><!-- main-nav-mobile -->
-<div id="main-nav">
-  <ul class="sm sm-dox" id="main-menu">
-    <li id="searchBoxPos2">
-        <div id="MSearchBox" class="MSearchBoxInactive">
-        <span class="left">
-          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
-          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"/>
-          </span><span class="right">
-            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
-          </span>
-        </div>
-    </li>
-  </ul>
-</div><!-- main-nav -->
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Buscar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -83,16 +58,20 @@ document.addEventListener('DOMContentLoaded', codefold.init);
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" class="ui-resizable-handle">
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded',() => { initNavTree('group__objetos.html','',''); });
+$(function(){initNavTree('group__objetos.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow">
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -119,33 +98,33 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('group__objetos
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Funciones</h2></td></tr>
-<tr class="memitem:gad7a1df263f6f823242a112ec11297434" id="r_gad7a1df263f6f823242a112ec11297434"><td class="memItemLeft">DHT&#160;</td><td class="memItemRight"><a class="el" href="#gad7a1df263f6f823242a112ec11297434">dht</a> (<a class="el" href="group__pines.html#ga757bb4e2bff6148de6ef3989b32a0126">DHTPIN</a>, <a class="el" href="group__pines.html#ga2c509dba12bba99883a5be9341b7a0c5">DHTTYPE</a>)</td></tr>
+<tr class="memitem:gad7a1df263f6f823242a112ec11297434" id="r_gad7a1df263f6f823242a112ec11297434"><td class="memItemLeft" align="right" valign="top">DHT&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad7a1df263f6f823242a112ec11297434">dht</a> (<a class="el" href="group__pines.html#ga757bb4e2bff6148de6ef3989b32a0126">DHTPIN</a>, <a class="el" href="group__pines.html#ga2c509dba12bba99883a5be9341b7a0c5">DHTTYPE</a>)</td></tr>
 <tr class="memdesc:gad7a1df263f6f823242a112ec11297434"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sensor DHT11 (temperatura y humedad).  <br /></td></tr>
-<tr class="memitem:gaf716357f3148e58868b44249b3fdac3d" id="r_gaf716357f3148e58868b44249b3fdac3d"><td class="memItemLeft">MFRC522&#160;</td><td class="memItemRight"><a class="el" href="#gaf716357f3148e58868b44249b3fdac3d">mfrc522</a> (<a class="el" href="group__pines.html#ga526d580d324bce60a3e964066fae77e3">SDA_PIN</a>, <a class="el" href="group__pines.html#ga36932b0e869e0114f32e255f61306d6b">RST_PIN</a>)</td></tr>
+<tr class="memitem:gaf716357f3148e58868b44249b3fdac3d" id="r_gaf716357f3148e58868b44249b3fdac3d"><td class="memItemLeft" align="right" valign="top">MFRC522&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf716357f3148e58868b44249b3fdac3d">mfrc522</a> (<a class="el" href="group__pines.html#ga526d580d324bce60a3e964066fae77e3">SDA_PIN</a>, <a class="el" href="group__pines.html#ga36932b0e869e0114f32e255f61306d6b">RST_PIN</a>)</td></tr>
 <tr class="memdesc:gaf716357f3148e58868b44249b3fdac3d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lector RFID RC522 (bus SPI).  <br /></td></tr>
-<tr class="memitem:gaf97afdf00af0e116e9b5957f6a470fc2" id="r_gaf97afdf00af0e116e9b5957f6a470fc2"><td class="memItemLeft">LiquidCrystal&#160;</td><td class="memItemRight"><a class="el" href="#gaf97afdf00af0e116e9b5957f6a470fc2">lcd</a> (12, 11, 5, 4, 3, 2)</td></tr>
+<tr class="memitem:gaf97afdf00af0e116e9b5957f6a470fc2" id="r_gaf97afdf00af0e116e9b5957f6a470fc2"><td class="memItemLeft" align="right" valign="top">LiquidCrystal&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf97afdf00af0e116e9b5957f6a470fc2">lcd</a> (12, 11, 5, 4, 3, 2)</td></tr>
 <tr class="memdesc:gaf97afdf00af0e116e9b5957f6a470fc2"><td class="mdescLeft">&#160;</td><td class="mdescRight">LCD 16x2: RS, E, D4, D5, D6, D7.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
-<tr class="memitem:ga78e079c658bb74084cba1f05475e9c0a" id="r_ga78e079c658bb74084cba1f05475e9c0a"><td class="memItemLeft">Servo&#160;</td><td class="memItemRight"><a class="el" href="#ga78e079c658bb74084cba1f05475e9c0a">servomotor</a></td></tr>
+<tr class="memitem:ga78e079c658bb74084cba1f05475e9c0a" id="r_ga78e079c658bb74084cba1f05475e9c0a"><td class="memItemLeft" align="right" valign="top">Servo&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga78e079c658bb74084cba1f05475e9c0a">servomotor</a></td></tr>
 <tr class="memdesc:ga78e079c658bb74084cba1f05475e9c0a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Servomotor SG90 (acción para frío).  <br /></td></tr>
-<tr class="memitem:ga829655a147df70dd4cc94eae40a2204e" id="r_ga829655a147df70dd4cc94eae40a2204e"><td class="memItemLeft">const byte&#160;</td><td class="memItemRight"><a class="el" href="#ga829655a147df70dd4cc94eae40a2204e">ROWS</a> = 4</td></tr>
+<tr class="memitem:ga829655a147df70dd4cc94eae40a2204e" id="r_ga829655a147df70dd4cc94eae40a2204e"><td class="memItemLeft" align="right" valign="top">const byte&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga829655a147df70dd4cc94eae40a2204e">ROWS</a> = 4</td></tr>
 <tr class="memdesc:ga829655a147df70dd4cc94eae40a2204e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Filas del teclado.  <br /></td></tr>
-<tr class="memitem:gaefd90f1160eaa105bc910d4d7c46b815" id="r_gaefd90f1160eaa105bc910d4d7c46b815"><td class="memItemLeft">const byte&#160;</td><td class="memItemRight"><a class="el" href="#gaefd90f1160eaa105bc910d4d7c46b815">COLS</a> = 4</td></tr>
+<tr class="memitem:gaefd90f1160eaa105bc910d4d7c46b815" id="r_gaefd90f1160eaa105bc910d4d7c46b815"><td class="memItemLeft" align="right" valign="top">const byte&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaefd90f1160eaa105bc910d4d7c46b815">COLS</a> = 4</td></tr>
 <tr class="memdesc:gaefd90f1160eaa105bc910d4d7c46b815"><td class="mdescLeft">&#160;</td><td class="mdescRight">Columnas del teclado.  <br /></td></tr>
-<tr class="memitem:ga856e873a1d14012d57ddb813c4a1e40a" id="r_ga856e873a1d14012d57ddb813c4a1e40a"><td class="memItemLeft">char&#160;</td><td class="memItemRight"><a class="el" href="#ga856e873a1d14012d57ddb813c4a1e40a">keys</a> [<a class="el" href="#ga829655a147df70dd4cc94eae40a2204e">ROWS</a>][<a class="el" href="#gaefd90f1160eaa105bc910d4d7c46b815">COLS</a>]</td></tr>
+<tr class="memitem:ga856e873a1d14012d57ddb813c4a1e40a" id="r_ga856e873a1d14012d57ddb813c4a1e40a"><td class="memItemLeft" align="right" valign="top">char&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga856e873a1d14012d57ddb813c4a1e40a">keys</a> [<a class="el" href="#ga829655a147df70dd4cc94eae40a2204e">ROWS</a>][<a class="el" href="#gaefd90f1160eaa105bc910d4d7c46b815">COLS</a>]</td></tr>
 <tr class="memdesc:ga856e873a1d14012d57ddb813c4a1e40a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Distribución de las teclas del teclado 4x4.  <br /></td></tr>
-<tr class="memitem:ga6d6753e0ae098b31e2f84d4024e361cf" id="r_ga6d6753e0ae098b31e2f84d4024e361cf"><td class="memItemLeft">byte&#160;</td><td class="memItemRight"><a class="el" href="#ga6d6753e0ae098b31e2f84d4024e361cf">rowPins</a> [<a class="el" href="#ga829655a147df70dd4cc94eae40a2204e">ROWS</a>] = {30, 32, 34, 36}</td></tr>
+<tr class="memitem:ga6d6753e0ae098b31e2f84d4024e361cf" id="r_ga6d6753e0ae098b31e2f84d4024e361cf"><td class="memItemLeft" align="right" valign="top">byte&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga6d6753e0ae098b31e2f84d4024e361cf">rowPins</a> [<a class="el" href="#ga829655a147df70dd4cc94eae40a2204e">ROWS</a>] = {30, 32, 34, 36}</td></tr>
 <tr class="memdesc:ga6d6753e0ae098b31e2f84d4024e361cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pines de las filas del teclado.  <br /></td></tr>
-<tr class="memitem:gaa9fece7b062124080e4b2976f9a8b675" id="r_gaa9fece7b062124080e4b2976f9a8b675"><td class="memItemLeft">byte&#160;</td><td class="memItemRight"><a class="el" href="#gaa9fece7b062124080e4b2976f9a8b675">colPins</a> [<a class="el" href="#gaefd90f1160eaa105bc910d4d7c46b815">COLS</a>] = {38, 40, 42, 44}</td></tr>
+<tr class="memitem:gaa9fece7b062124080e4b2976f9a8b675" id="r_gaa9fece7b062124080e4b2976f9a8b675"><td class="memItemLeft" align="right" valign="top">byte&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa9fece7b062124080e4b2976f9a8b675">colPins</a> [<a class="el" href="#gaefd90f1160eaa105bc910d4d7c46b815">COLS</a>] = {38, 40, 42, 44}</td></tr>
 <tr class="memdesc:gaa9fece7b062124080e4b2976f9a8b675"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pines de las columnas del teclado.  <br /></td></tr>
-<tr class="memitem:ga0e6c3cc7e8c762ab0ca1fa2296d7bbfe" id="r_ga0e6c3cc7e8c762ab0ca1fa2296d7bbfe"><td class="memItemLeft">Keypad&#160;</td><td class="memItemRight"><a class="el" href="#ga0e6c3cc7e8c762ab0ca1fa2296d7bbfe">keypad</a> = Keypad(makeKeymap(<a class="el" href="#ga856e873a1d14012d57ddb813c4a1e40a">keys</a>), <a class="el" href="#ga6d6753e0ae098b31e2f84d4024e361cf">rowPins</a>, <a class="el" href="#gaa9fece7b062124080e4b2976f9a8b675">colPins</a>, <a class="el" href="#ga829655a147df70dd4cc94eae40a2204e">ROWS</a>, <a class="el" href="#gaefd90f1160eaa105bc910d4d7c46b815">COLS</a>)</td></tr>
+<tr class="memitem:ga0e6c3cc7e8c762ab0ca1fa2296d7bbfe" id="r_ga0e6c3cc7e8c762ab0ca1fa2296d7bbfe"><td class="memItemLeft" align="right" valign="top">Keypad&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0e6c3cc7e8c762ab0ca1fa2296d7bbfe">keypad</a> = Keypad(makeKeymap(<a class="el" href="#ga856e873a1d14012d57ddb813c4a1e40a">keys</a>), <a class="el" href="#ga6d6753e0ae098b31e2f84d4024e361cf">rowPins</a>, <a class="el" href="#gaa9fece7b062124080e4b2976f9a8b675">colPins</a>, <a class="el" href="#ga829655a147df70dd4cc94eae40a2204e">ROWS</a>, <a class="el" href="#gaefd90f1160eaa105bc910d4d7c46b815">COLS</a>)</td></tr>
 <tr class="memdesc:ga0e6c3cc7e8c762ab0ca1fa2296d7bbfe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Teclado matricial 4x4.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descripción detallada</h2>
-<div class="textblock"><p>Instancias de las librerías de sensores, actuadores e interfaz. </p>
-</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentación de funciones</h2>
+<p>Instancias de las librerías de sensores, actuadores e interfaz. </p>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentación de funciones</h2>
 <a id="gad7a1df263f6f823242a112ec11297434" name="gad7a1df263f6f823242a112ec11297434"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#gad7a1df263f6f823242a112ec11297434">&#9670;&#160;</a></span>dht()</h2>
 
@@ -250,7 +229,7 @@ Variables</h2></td></tr>
 
 <p>Servomotor SG90 (acción para frío). </p>
 
-<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00075">75</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00087">87</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
 
 </div>
 </div>
@@ -268,7 +247,7 @@ Variables</h2></td></tr>
 
 <p>Filas del teclado. </p>
 
-<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00078">78</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00090">90</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
 
 </div>
 </div>
@@ -286,7 +265,7 @@ Variables</h2></td></tr>
 
 <p>Columnas del teclado. </p>
 
-<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00079">79</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00091">91</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
 
 </div>
 </div>
@@ -301,7 +280,7 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<b>Valor inicial:</b><div class="fragment"><div class="line">          = {</div>
+<b>Valor inicial:</b><div class="fragment"><div class="line">= {</div>
 <div class="line">  {<span class="charliteral">&#39;1&#39;</span>,<span class="charliteral">&#39;2&#39;</span>,<span class="charliteral">&#39;3&#39;</span>,<span class="charliteral">&#39;A&#39;</span>},</div>
 <div class="line">  {<span class="charliteral">&#39;4&#39;</span>,<span class="charliteral">&#39;5&#39;</span>,<span class="charliteral">&#39;6&#39;</span>,<span class="charliteral">&#39;B&#39;</span>},</div>
 <div class="line">  {<span class="charliteral">&#39;7&#39;</span>,<span class="charliteral">&#39;8&#39;</span>,<span class="charliteral">&#39;9&#39;</span>,<span class="charliteral">&#39;C&#39;</span>},</div>
@@ -310,7 +289,7 @@ Variables</h2></td></tr>
 </div><!-- fragment -->
 <p>Distribución de las teclas del teclado 4x4. </p>
 
-<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00081">81</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00093">93</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
 
 </div>
 </div>
@@ -328,7 +307,7 @@ Variables</h2></td></tr>
 
 <p>Pines de las filas del teclado. </p>
 
-<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00087">87</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00099">99</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
 
 </div>
 </div>
@@ -346,7 +325,7 @@ Variables</h2></td></tr>
 
 <p>Pines de las columnas del teclado. </p>
 
-<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00088">88</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00100">100</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
 
 </div>
 </div>
@@ -364,7 +343,7 @@ Variables</h2></td></tr>
 
 <p>Teclado matricial 4x4. </p>
 
-<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00089">89</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00101">101</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
 
 </div>
 </div>
@@ -381,7 +360,7 @@ Variables</h2></td></tr>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

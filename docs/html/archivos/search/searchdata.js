@@ -1,13 +1,13 @@
 var indexSectionsWithContent =
 {
-  0: "abcdefhiklmnoprstuy🌡👥📖🚀🧰",
+  0: "abcdefhiklmnoprstuvy🌡👥📖🚀🧰",
   1: "u",
   2: "cdr",
-  3: "abcdefilmprst",
-  4: "chiklprstu",
+  3: "abcdefilmprstv",
+  4: "cdhiklnprstu",
   5: "is",
   6: "abcemnpt",
-  7: "acdeflmopstuy",
+  7: "acdeflmopstuvy",
   8: "acdefimpstu🌡👥📖🚀🧰"
 };
 

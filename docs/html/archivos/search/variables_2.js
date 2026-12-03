@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['input_0',['input',['../group__fsm.html#gad4db59ccea8946af2bb70f8269e99eeb',1,'ConfortTermico.ino']]],
-  ['intentosfallidos_1',['intentosFallidos',['../group__usuarios.html#ga35c6d852422d51628a060ad8f323746e',1,'ConfortTermico.ino']]]
+  ['humedad_0',['humedad',['../group__confort.html#ga34280c09711b9f4f72211e5c467b57bf',1,'ConfortTermico.ino']]],
+  ['humlut_1',['humLUT',['../group__confort.html#gad3171b6764a47b960af90b9b098d81ba',1,'ConfortTermico.ino']]]
 ];

@@ -3,12 +3,12 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>Sistema de Confort Térmico: Sensores y cálculo del PMV</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
-<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -35,47 +35,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Generado por Doxygen 1.18.0 -->
+<!-- Generado por Doxygen 1.15.0 -->
 <script type="text/javascript">
-let searchBox = new SearchBox("searchBox", "search/",'.html');
+var searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded', codefold.init);
-</script>
-<script type="application/json" id="doxygen-config">
-{
-  "relPath": "",
-  "generateTreeView": true,
-  "searchEngine": true,
-  "serverBasedSearch": false,
-  "disableIndex": false,
-  "dynamicMenus": true,
-  "fullSidebar": false
-}
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<div id="main-nav-mobile">
-<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
-<label class="main-menu-btn" for="main-menu-state">
-<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
-<span id="searchBoxPos1"></span>
-</div>
-</div><!-- main-nav-mobile -->
-<div id="main-nav">
-  <ul class="sm sm-dox" id="main-menu">
-    <li id="searchBoxPos2">
-        <div id="MSearchBox" class="MSearchBoxInactive">
-        <span class="left">
-          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
-          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"/>
-          </span><span class="right">
-            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
-          </span>
-        </div>
-    </li>
-  </ul>
-</div><!-- main-nav -->
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Buscar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -83,16 +58,20 @@ document.addEventListener('DOMContentLoaded', codefold.init);
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" class="ui-resizable-handle">
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded',() => { initNavTree('group__confort.html','',''); });
+$(function(){initNavTree('group__confort.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow">
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -117,33 +96,104 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('group__confort
 <p>Lecturas del ambiente y estimación del confort térmico.  
 <a href="#details">Más...</a></p>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
+defines</h2></td></tr>
+<tr class="memitem:ga2a5f42a8535ee1e6d7dfb19582008366" id="r_ga2a5f42a8535ee1e6d7dfb19582008366"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga2a5f42a8535ee1e6d7dfb19582008366">LUZ_OSCURO</a>&#160;&#160;&#160;250</td></tr>
+<tr class="memdesc:ga2a5f42a8535ee1e6d7dfb19582008366"><td class="mdescLeft">&#160;</td><td class="mdescRight">Por debajo: modo ahorro (no climatiza).  <br /></td></tr>
+<tr class="memitem:ga3d6b232ea47783acfae3aa6b5785e14e" id="r_ga3d6b232ea47783acfae3aa6b5785e14e"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3d6b232ea47783acfae3aa6b5785e14e">LUZ_SOL</a>&#160;&#160;&#160;800</td></tr>
+<tr class="memdesc:ga3d6b232ea47783acfae3aa6b5785e14e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Por encima: luz fuerte / sol directo.  <br /></td></tr>
+<tr class="memitem:gae00d99f5f21f2c1e4b7b16753c9c7809" id="r_gae00d99f5f21f2c1e4b7b16753c9c7809"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae00d99f5f21f2c1e4b7b16753c9c7809">AJUSTE_SOL</a>&#160;&#160;&#160;0.2</td></tr>
+<tr class="memdesc:gae00d99f5f21f2c1e4b7b16753c9c7809"><td class="mdescLeft">&#160;</td><td class="mdescRight">Valor que se suma al PMV con luz fuerte.  <br /></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
-<tr class="memitem:ga8347aeb522c9e13e9f376640fad780e7" id="r_ga8347aeb522c9e13e9f376640fad780e7"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#ga8347aeb522c9e13e9f376640fad780e7">temperatura</a> = 0</td></tr>
+<tr class="memitem:ga8347aeb522c9e13e9f376640fad780e7" id="r_ga8347aeb522c9e13e9f376640fad780e7"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8347aeb522c9e13e9f376640fad780e7">temperatura</a> = 0</td></tr>
 <tr class="memdesc:ga8347aeb522c9e13e9f376640fad780e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">°C  <br /></td></tr>
-<tr class="memitem:ga34280c09711b9f4f72211e5c467b57bf" id="r_ga34280c09711b9f4f72211e5c467b57bf"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#ga34280c09711b9f4f72211e5c467b57bf">humedad</a> = 0</td></tr>
+<tr class="memitem:ga34280c09711b9f4f72211e5c467b57bf" id="r_ga34280c09711b9f4f72211e5c467b57bf"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga34280c09711b9f4f72211e5c467b57bf">humedad</a> = 0</td></tr>
 <tr class="memdesc:ga34280c09711b9f4f72211e5c467b57bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">%  <br /></td></tr>
-<tr class="memitem:ga361d9560a5d2b91fded39e22d14764e4" id="r_ga361d9560a5d2b91fded39e22d14764e4"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ga361d9560a5d2b91fded39e22d14764e4">luz</a> = 0</td></tr>
+<tr class="memitem:ga361d9560a5d2b91fded39e22d14764e4" id="r_ga361d9560a5d2b91fded39e22d14764e4"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga361d9560a5d2b91fded39e22d14764e4">luz</a> = 0</td></tr>
 <tr class="memdesc:ga361d9560a5d2b91fded39e22d14764e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lectura de la LDR.  <br /></td></tr>
-<tr class="memitem:gaff381a7259773b6beefe13660426e997" id="r_gaff381a7259773b6beefe13660426e997"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#gaff381a7259773b6beefe13660426e997">pmv</a> = 0</td></tr>
+<tr class="memitem:gaff381a7259773b6beefe13660426e997" id="r_gaff381a7259773b6beefe13660426e997"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaff381a7259773b6beefe13660426e997">pmv</a> = 0</td></tr>
 <tr class="memdesc:gaff381a7259773b6beefe13660426e997"><td class="mdescLeft">&#160;</td><td class="mdescRight">PMV calculado.  <br /></td></tr>
-<tr class="memitem:ga0a9921c766b315ed197696fe8a4b238d" id="r_ga0a9921c766b315ed197696fe8a4b238d"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ga0a9921c766b315ed197696fe8a4b238d">lecturasAltas</a> = 0</td></tr>
+<tr class="memitem:ga0a9921c766b315ed197696fe8a4b238d" id="r_ga0a9921c766b315ed197696fe8a4b238d"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0a9921c766b315ed197696fe8a4b238d">lecturasAltas</a> = 0</td></tr>
 <tr class="memdesc:ga0a9921c766b315ed197696fe8a4b238d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lecturas seguidas con T &gt; 30 °C.  <br /></td></tr>
-<tr class="memitem:ga946e9d221c30f95d173b80b633c7fb5b" id="r_ga946e9d221c30f95d173b80b633c7fb5b"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ga946e9d221c30f95d173b80b633c7fb5b">lecturaNueva</a> = false</td></tr>
-<tr class="memdesc:ga946e9d221c30f95d173b80b633c7fb5b"><td class="mdescLeft">&#160;</td><td class="mdescRight">true cuando hay una lectura que <a class="el" href="group__entradas.html#ga1846f250dc984febfc5e5b9abb58aab4" title="Clasifica la última lectura según los límites del usuario.">leerCondiciones()</a> aún no revisó  <br /></td></tr>
-<tr class="memitem:ga46f30187e449491126c58ad2fa434bbf" id="r_ga46f30187e449491126c58ad2fa434bbf"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ga46f30187e449491126c58ad2fa434bbf">tiempoCumplido</a> = false</td></tr>
+<tr class="memitem:ga946e9d221c30f95d173b80b633c7fb5b" id="r_ga946e9d221c30f95d173b80b633c7fb5b"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga946e9d221c30f95d173b80b633c7fb5b">lecturaNueva</a> = false</td></tr>
+<tr class="memdesc:ga946e9d221c30f95d173b80b633c7fb5b"><td class="mdescLeft">&#160;</td><td class="mdescRight">true cuando hay una lectura que <a class="el" href="group__entradas.html#ga1846f250dc984febfc5e5b9abb58aab4" title="Clasifica la última lectura según los límites de los presentes.">leerCondiciones()</a> aún no revisó  <br /></td></tr>
+<tr class="memitem:ga46f30187e449491126c58ad2fa434bbf" id="r_ga46f30187e449491126c58ad2fa434bbf"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga46f30187e449491126c58ad2fa434bbf">tiempoCumplido</a> = false</td></tr>
 <tr class="memdesc:ga46f30187e449491126c58ad2fa434bbf"><td class="mdescLeft">&#160;</td><td class="mdescRight">true cuando terminó el tiempo del estado (lo pone <a class="el" href="group__tareas.html#gaaafda8925bec75367e739edb9c6a938e" title="Terminó el tiempo del estado actual.">finTiempo()</a>)  <br /></td></tr>
-<tr class="memitem:gaa63116e0bd6784f34384018a76a07529" id="r_gaa63116e0bd6784f34384018a76a07529"><td class="memItemLeft">const float&#160;</td><td class="memItemRight"><a class="el" href="#gaa63116e0bd6784f34384018a76a07529">tempLUT</a> [] = {20, 22, 24, 26, 28}</td></tr>
+<tr class="memitem:ga611770a3ffa2961740c14fbb15dfefd4" id="r_ga611770a3ffa2961740c14fbb15dfefd4"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga611770a3ffa2961740c14fbb15dfefd4">salaVaciaPendiente</a> = false</td></tr>
+<tr class="memdesc:ga611770a3ffa2961740c14fbb15dfefd4"><td class="mdescLeft">&#160;</td><td class="mdescRight">true si la sala quedó vacía con el ventilador o el servo activo  <br /></td></tr>
+<tr class="memitem:gaa63116e0bd6784f34384018a76a07529" id="r_gaa63116e0bd6784f34384018a76a07529"><td class="memItemLeft" align="right" valign="top">const float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa63116e0bd6784f34384018a76a07529">tempLUT</a> [] = {20, 22, 24, 26, 28}</td></tr>
 <tr class="memdesc:gaa63116e0bd6784f34384018a76a07529"><td class="mdescLeft">&#160;</td><td class="mdescRight">Temperaturas de la tabla (°C).  <br /></td></tr>
-<tr class="memitem:gad3171b6764a47b960af90b9b098d81ba" id="r_gad3171b6764a47b960af90b9b098d81ba"><td class="memItemLeft">const float&#160;</td><td class="memItemRight"><a class="el" href="#gad3171b6764a47b960af90b9b098d81ba">humLUT</a> [] = {40, 50, 60, 70}</td></tr>
+<tr class="memitem:gad3171b6764a47b960af90b9b098d81ba" id="r_gad3171b6764a47b960af90b9b098d81ba"><td class="memItemLeft" align="right" valign="top">const float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad3171b6764a47b960af90b9b098d81ba">humLUT</a> [] = {40, 50, 60, 70}</td></tr>
 <tr class="memdesc:gad3171b6764a47b960af90b9b098d81ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Humedades de la tabla (%).  <br /></td></tr>
-<tr class="memitem:ga3e60c2dae6b0c4ec9c31fd4d321e03b9" id="r_ga3e60c2dae6b0c4ec9c31fd4d321e03b9"><td class="memItemLeft">const float&#160;</td><td class="memItemRight"><a class="el" href="#ga3e60c2dae6b0c4ec9c31fd4d321e03b9">pmvLUT</a> [5][4]</td></tr>
+<tr class="memitem:ga3e60c2dae6b0c4ec9c31fd4d321e03b9" id="r_ga3e60c2dae6b0c4ec9c31fd4d321e03b9"><td class="memItemLeft" align="right" valign="top">const float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3e60c2dae6b0c4ec9c31fd4d321e03b9">pmvLUT</a> [5][4]</td></tr>
 <tr class="memdesc:ga3e60c2dae6b0c4ec9c31fd4d321e03b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Valores de PMV para cada par [temperatura][humedad] de la tabla.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descripción detallada</h2>
-<div class="textblock"><p>Lecturas del ambiente y estimación del confort térmico. </p>
-<p>El PMV (Predicted Mean Vote) va de -3 (mucho frío) a +3 (mucho calor); 0 es confort. Se obtiene de una tabla por interpolación bilineal. </p>
-</div><a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Documentación de variables</h2>
+<p>Lecturas del ambiente y estimación del confort térmico. </p>
+<p>El PMV (Predicted Mean Vote) va de -3 (mucho frío) a +3 (mucho calor); 0 es confort. Se obtiene de una tabla por interpolación bilineal.</p>
+<p>La luz (LDR) también participa en el control, sin estados extra:</p><ul>
+<li>Luz fuerte (&gt; <a class="el" href="#ga3d6b232ea47783acfae3aa6b5785e14e" title="Por encima: luz fuerte / sol directo.">LUZ_SOL</a>): se supone sol directo, que hace sentir más calor; al PMV se le suma <a class="el" href="#gae00d99f5f21f2c1e4b7b16753c9c7809" title="Valor que se suma al PMV con luz fuerte.">AJUSTE_SOL</a>.</li>
+<li>Poca luz (&lt; <a class="el" href="#ga2a5f42a8535ee1e6d7dfb19582008366" title="Por debajo: modo ahorro (no climatiza).">LUZ_OSCURO</a>): salón a oscuras, nadie trabajando; modo ahorro, no se climatiza (como con la puerta abierta).</li>
+</ul>
+<p>Umbrales medidos en el laboratorio: tapada ≈ 110–130, lámparas del salón ≈ 520–650, linterna directa ≈ 940. </p>
+<a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Documentación de «define»</h2>
+<a id="ga2a5f42a8535ee1e6d7dfb19582008366" name="ga2a5f42a8535ee1e6d7dfb19582008366"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2a5f42a8535ee1e6d7dfb19582008366">&#9670;&#160;</a></span>LUZ_OSCURO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define LUZ_OSCURO&#160;&#160;&#160;250</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Por debajo: modo ahorro (no climatiza). </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00204">204</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+<a id="ga3d6b232ea47783acfae3aa6b5785e14e" name="ga3d6b232ea47783acfae3aa6b5785e14e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3d6b232ea47783acfae3aa6b5785e14e">&#9670;&#160;</a></span>LUZ_SOL</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define LUZ_SOL&#160;&#160;&#160;800</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Por encima: luz fuerte / sol directo. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00205">205</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+<a id="gae00d99f5f21f2c1e4b7b16753c9c7809" name="gae00d99f5f21f2c1e4b7b16753c9c7809"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gae00d99f5f21f2c1e4b7b16753c9c7809">&#9670;&#160;</a></span>AJUSTE_SOL</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define AJUSTE_SOL&#160;&#160;&#160;0.2</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Valor que se suma al PMV con luz fuerte. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00206">206</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+<a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Documentación de variables</h2>
 <a id="ga8347aeb522c9e13e9f376640fad780e7" name="ga8347aeb522c9e13e9f376640fad780e7"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga8347aeb522c9e13e9f376640fad780e7">&#9670;&#160;</a></span>temperatura</h2>
 
@@ -158,7 +208,7 @@ Variables</h2></td></tr>
 
 <p>°C </p>
 
-<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00141">141</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00208">208</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
 
 </div>
 </div>
@@ -176,7 +226,7 @@ Variables</h2></td></tr>
 
 <p>% </p>
 
-<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00142">142</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00209">209</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
 
 </div>
 </div>
@@ -194,7 +244,7 @@ Variables</h2></td></tr>
 
 <p>Lectura de la LDR. </p>
 
-<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00143">143</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00210">210</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
 
 </div>
 </div>
@@ -212,7 +262,7 @@ Variables</h2></td></tr>
 
 <p>PMV calculado. </p>
 
-<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00144">144</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00211">211</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
 
 </div>
 </div>
@@ -230,7 +280,7 @@ Variables</h2></td></tr>
 
 <p>Lecturas seguidas con T &gt; 30 °C. </p>
 
-<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00145">145</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00212">212</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
 
 </div>
 </div>
@@ -246,9 +296,9 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>true cuando hay una lectura que <a class="el" href="group__entradas.html#ga1846f250dc984febfc5e5b9abb58aab4" title="Clasifica la última lectura según los límites del usuario.">leerCondiciones()</a> aún no revisó </p>
+<p>true cuando hay una lectura que <a class="el" href="group__entradas.html#ga1846f250dc984febfc5e5b9abb58aab4" title="Clasifica la última lectura según los límites de los presentes.">leerCondiciones()</a> aún no revisó </p>
 
-<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00146">146</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00213">213</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
 
 </div>
 </div>
@@ -266,7 +316,25 @@ Variables</h2></td></tr>
 
 <p>true cuando terminó el tiempo del estado (lo pone <a class="el" href="group__tareas.html#gaaafda8925bec75367e739edb9c6a938e" title="Terminó el tiempo del estado actual.">finTiempo()</a>) </p>
 
-<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00147">147</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00214">214</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+<a id="ga611770a3ffa2961740c14fbb15dfefd4" name="ga611770a3ffa2961740c14fbb15dfefd4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga611770a3ffa2961740c14fbb15dfefd4">&#9670;&#160;</a></span>salaVaciaPendiente</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool salaVaciaPendiente = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>true si la sala quedó vacía con el ventilador o el servo activo </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00215">215</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
 
 </div>
 </div>
@@ -284,7 +352,7 @@ Variables</h2></td></tr>
 
 <p>Temperaturas de la tabla (°C). </p>
 
-<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00150">150</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00218">218</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
 
 </div>
 </div>
@@ -302,7 +370,7 @@ Variables</h2></td></tr>
 
 <p>Humedades de la tabla (%). </p>
 
-<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00151">151</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00219">219</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
 
 </div>
 </div>
@@ -317,7 +385,7 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<b>Valor inicial:</b><div class="fragment"><div class="line">                   = {</div>
+<b>Valor inicial:</b><div class="fragment"><div class="line">= {</div>
 <div class="line">  {-1.94, -1.88, -1.81, -1.75},</div>
 <div class="line">  {-1.22, -1.17, -1.10, -1.03},</div>
 <div class="line">  {-0.58, -0.50, -0.42, -0.34},</div>
@@ -327,7 +395,7 @@ Variables</h2></td></tr>
 </div><!-- fragment -->
 <p>Valores de PMV para cada par [temperatura][humedad] de la tabla. </p>
 
-<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00153">153</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00221">221</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
 
 </div>
 </div>
@@ -344,7 +412,7 @@ Variables</h2></td></tr>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

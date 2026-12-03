@@ -3,12 +3,12 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>Sistema de Confort Térmico: Usuarios y EEPROM</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
-<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -35,47 +35,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Generado por Doxygen 1.18.0 -->
+<!-- Generado por Doxygen 1.15.0 -->
 <script type="text/javascript">
-let searchBox = new SearchBox("searchBox", "search/",'.html');
+var searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded', codefold.init);
-</script>
-<script type="application/json" id="doxygen-config">
-{
-  "relPath": "",
-  "generateTreeView": true,
-  "searchEngine": true,
-  "serverBasedSearch": false,
-  "disableIndex": false,
-  "dynamicMenus": true,
-  "fullSidebar": false
-}
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<div id="main-nav-mobile">
-<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
-<label class="main-menu-btn" for="main-menu-state">
-<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
-<span id="searchBoxPos1"></span>
-</div>
-</div><!-- main-nav-mobile -->
-<div id="main-nav">
-  <ul class="sm sm-dox" id="main-menu">
-    <li id="searchBoxPos2">
-        <div id="MSearchBox" class="MSearchBoxInactive">
-        <span class="left">
-          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
-          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"/>
-          </span><span class="right">
-            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
-          </span>
-        </div>
-    </li>
-  </ul>
-</div><!-- main-nav -->
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Buscar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -83,16 +58,20 @@ document.addEventListener('DOMContentLoaded', codefold.init);
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" class="ui-resizable-handle">
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded',() => { initNavTree('group__usuarios.html','',''); });
+$(function(){initNavTree('group__usuarios.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow">
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -119,29 +98,51 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('group__usuario
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Clases</h2></td></tr>
-<tr class="memitem:Usuario" id="r_Usuario"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_usuario.html">Usuario</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Datos de un usuario: tarjeta, clave, perfil y sus límites de PMV.  <a href="struct_usuario.html#details">Más...</a><br /></td></tr>
+<tr class="memitem:Usuario" id="r_Usuario"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structUsuario.html">Usuario</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Datos de un usuario: tarjeta, clave, perfil y sus límites de PMV.  <a href="structUsuario.html#details">Más...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
 defines</h2></td></tr>
-<tr class="memitem:ga37bfa35d99e5151f9fc03b0ac6fb1778" id="r_ga37bfa35d99e5151f9fc03b0ac6fb1778"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ga37bfa35d99e5151f9fc03b0ac6fb1778">EEPROM_MARCA</a>&#160;&#160;&#160;0x42</td></tr>
-<tr class="memdesc:ga37bfa35d99e5151f9fc03b0ac6fb1778"><td class="mdescLeft">&#160;</td><td class="mdescRight">Indica que la EEPROM ya tiene los usuarios.  <br /></td></tr>
+<tr class="memitem:gab11501e61381e82b6d8c497b80e40f8c" id="r_gab11501e61381e82b6d8c497b80e40f8c"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab11501e61381e82b6d8c497b80e40f8c">NUM_USUARIOS</a>&#160;&#160;&#160;5</td></tr>
+<tr class="memdesc:gab11501e61381e82b6d8c497b80e40f8c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cantidad de usuarios registrados.  <br /></td></tr>
+<tr class="memitem:ga37bfa35d99e5151f9fc03b0ac6fb1778" id="r_ga37bfa35d99e5151f9fc03b0ac6fb1778"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga37bfa35d99e5151f9fc03b0ac6fb1778">EEPROM_MARCA</a>&#160;&#160;&#160;0x4A</td></tr>
+<tr class="memdesc:ga37bfa35d99e5151f9fc03b0ac6fb1778"><td class="mdescLeft">&#160;</td><td class="mdescRight">Indica que la EEPROM ya tiene los usuarios (cámbiela al editar USUARIOS).  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
-<tr class="memitem:ga39e2988da556dfaaf18cc8d37feed6b2" id="r_ga39e2988da556dfaaf18cc8d37feed6b2"><td class="memItemLeft">const <a class="el" href="struct_usuario.html">Usuario</a>&#160;</td><td class="memItemRight"><a class="el" href="#ga39e2988da556dfaaf18cc8d37feed6b2">USUARIOS</a> [3]</td></tr>
-<tr class="memdesc:ga39e2988da556dfaaf18cc8d37feed6b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Usuarios que se escriben en la EEPROM la primera vez.  <br /></td></tr>
-<tr class="memitem:ga3cb957ac6c5dcedebff294399d4dcf85" id="r_ga3cb957ac6c5dcedebff294399d4dcf85"><td class="memItemLeft"><a class="el" href="struct_usuario.html">Usuario</a>&#160;</td><td class="memItemRight"><a class="el" href="#ga3cb957ac6c5dcedebff294399d4dcf85">usuario</a></td></tr>
-<tr class="memdesc:ga3cb957ac6c5dcedebff294399d4dcf85"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="struct_usuario.html" title="Datos de un usuario: tarjeta, clave, perfil y sus límites de PMV.">Usuario</a> de la tarjeta leída.  <br /></td></tr>
-<tr class="memitem:gaf975304e4a7adde6162bd5a6df1893c3" id="r_gaf975304e4a7adde6162bd5a6df1893c3"><td class="memItemLeft">String&#160;</td><td class="memItemRight"><a class="el" href="#gaf975304e4a7adde6162bd5a6df1893c3">claveIngresada</a> = &quot;&quot;</td></tr>
+<tr class="memitem:ga66f72355d54400f0fc4f852d5e0fcf35" id="r_ga66f72355d54400f0fc4f852d5e0fcf35"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structUsuario.html">Usuario</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga66f72355d54400f0fc4f852d5e0fcf35">USUARIOS</a> [<a class="el" href="#gab11501e61381e82b6d8c497b80e40f8c">NUM_USUARIOS</a>]</td></tr>
+<tr class="memdesc:ga66f72355d54400f0fc4f852d5e0fcf35"><td class="mdescLeft">&#160;</td><td class="mdescRight">Usuarios que se escriben en la EEPROM la primera vez.  <br /></td></tr>
+<tr class="memitem:ga3cb957ac6c5dcedebff294399d4dcf85" id="r_ga3cb957ac6c5dcedebff294399d4dcf85"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structUsuario.html">Usuario</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3cb957ac6c5dcedebff294399d4dcf85">usuario</a></td></tr>
+<tr class="memdesc:ga3cb957ac6c5dcedebff294399d4dcf85"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="structUsuario.html" title="Datos de un usuario: tarjeta, clave, perfil y sus límites de PMV.">Usuario</a> de la tarjeta leída en ESPERA_TARJETA (primera persona).  <br /></td></tr>
+<tr class="memitem:ga00767c587ea0c41c30422cd6352d84c3" id="r_ga00767c587ea0c41c30422cd6352d84c3"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga00767c587ea0c41c30422cd6352d84c3">idxUsuario</a> = -1</td></tr>
+<tr class="memdesc:ga00767c587ea0c41c30422cd6352d84c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Posición de <a class="el" href="#ga3cb957ac6c5dcedebff294399d4dcf85" title="Usuario de la tarjeta leída en ESPERA_TARJETA (primera persona).">usuario</a> en la EEPROM.  <br /></td></tr>
+<tr class="memitem:gaf975304e4a7adde6162bd5a6df1893c3" id="r_gaf975304e4a7adde6162bd5a6df1893c3"><td class="memItemLeft" align="right" valign="top">String&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf975304e4a7adde6162bd5a6df1893c3">claveIngresada</a> = &quot;&quot;</td></tr>
 <tr class="memdesc:gaf975304e4a7adde6162bd5a6df1893c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dígitos escritos hasta ahora (máximo 4).  <br /></td></tr>
-<tr class="memitem:ga35c6d852422d51628a060ad8f323746e" id="r_ga35c6d852422d51628a060ad8f323746e"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ga35c6d852422d51628a060ad8f323746e">intentosFallidos</a> = 0</td></tr>
+<tr class="memitem:ga35c6d852422d51628a060ad8f323746e" id="r_ga35c6d852422d51628a060ad8f323746e"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga35c6d852422d51628a060ad8f323746e">intentosFallidos</a> = 0</td></tr>
 <tr class="memdesc:ga35c6d852422d51628a060ad8f323746e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Claves erradas seguidas; con 3 se pasa a BLOQUEO.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descripción detallada</h2>
-<div class="textblock"><p>Perfiles de usuario guardados en la memoria EEPROM. </p>
-<p>Distribución de la EEPROM: byte 0 = marca <a class="el" href="#ga37bfa35d99e5151f9fc03b0ac6fb1778" title="Indica que la EEPROM ya tiene los usuarios.">EEPROM_MARCA</a>; desde el byte 1, los 3 usuarios seguidos (sizeof(Usuario) bytes cada uno). </p>
-</div><a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Documentación de «define»</h2>
+<p>Perfiles de usuario guardados en la memoria EEPROM. </p>
+<p>Distribución de la EEPROM: byte 0 = marca <a class="el" href="#ga37bfa35d99e5151f9fc03b0ac6fb1778" title="Indica que la EEPROM ya tiene los usuarios (cámbiela al editar USUARIOS).">EEPROM_MARCA</a>; desde el byte 1, los <a class="el" href="#gab11501e61381e82b6d8c497b80e40f8c" title="Cantidad de usuarios registrados.">NUM_USUARIOS</a> usuarios seguidos (sizeof(Usuario) bytes cada uno). </p>
+<a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Documentación de «define»</h2>
+<a id="gab11501e61381e82b6d8c497b80e40f8c" name="gab11501e61381e82b6d8c497b80e40f8c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gab11501e61381e82b6d8c497b80e40f8c">&#9670;&#160;</a></span>NUM_USUARIOS</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define NUM_USUARIOS&#160;&#160;&#160;5</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cantidad de usuarios registrados. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00114">114</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
 <a id="ga37bfa35d99e5151f9fc03b0ac6fb1778" name="ga37bfa35d99e5151f9fc03b0ac6fb1778"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga37bfa35d99e5151f9fc03b0ac6fb1778">&#9670;&#160;</a></span>EEPROM_MARCA</h2>
 
@@ -149,40 +150,48 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define EEPROM_MARCA&#160;&#160;&#160;0x42</td>
+          <td class="memname">#define EEPROM_MARCA&#160;&#160;&#160;0x4A</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>Indica que la EEPROM ya tiene los usuarios. </p>
+<p>Indica que la EEPROM ya tiene los usuarios (cámbiela al editar USUARIOS). </p>
 
-<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00125">125</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00148">148</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
 
 </div>
 </div>
 <a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Documentación de variables</h2>
-<a id="ga39e2988da556dfaaf18cc8d37feed6b2" name="ga39e2988da556dfaaf18cc8d37feed6b2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga39e2988da556dfaaf18cc8d37feed6b2">&#9670;&#160;</a></span>USUARIOS</h2>
+<a id="ga66f72355d54400f0fc4f852d5e0fcf35" name="ga66f72355d54400f0fc4f852d5e0fcf35"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga66f72355d54400f0fc4f852d5e0fcf35">&#9670;&#160;</a></span>USUARIOS</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">const <a class="el" href="struct_usuario.html">Usuario</a> USUARIOS[3]</td>
+          <td class="memname">const <a class="el" href="structUsuario.html">Usuario</a> USUARIOS[<a class="el" href="#gab11501e61381e82b6d8c497b80e40f8c">NUM_USUARIOS</a>]</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<b>Valor inicial:</b><div class="fragment"><div class="line">                       = {</div>
-<div class="line">  {<span class="stringliteral">&quot;F3AF2B27&quot;</span>, <span class="stringliteral">&quot;1234&quot;</span>, <span class="stringliteral">&quot;Administrador&quot;</span>, -0.7, 0.5},</div>
-<div class="line">  {<span class="stringliteral">&quot;5CF8D773&quot;</span>, <span class="stringliteral">&quot;5678&quot;</span>, <span class="stringliteral">&quot;Operario&quot;</span>,      -1.0, 0.3},</div>
-<div class="line">  {<span class="stringliteral">&quot;A1B2C3D4&quot;</span>, <span class="stringliteral">&quot;2468&quot;</span>, <span class="stringliteral">&quot;Gerente&quot;</span>,       -0.5, 0.7},  </div>
+<b>Valor inicial:</b><div class="fragment"><div class="line">= {</div>
+<div class="line">  {<span class="stringliteral">&quot;04B8389A853280&quot;</span>, <span class="stringliteral">&quot;1111&quot;</span>, <span class="stringliteral">&quot;Supervisor&quot;</span>, -1.0,  1.0},</div>
+<div class="line">  {<span class="stringliteral">&quot;04AAFFA2853280&quot;</span>, <span class="stringliteral">&quot;2222&quot;</span>, <span class="stringliteral">&quot;Operario&quot;</span>,   -3.0, -1.0},</div>
+<div class="line">  {<span class="stringliteral">&quot;3BCACC05&quot;</span>,       <span class="stringliteral">&quot;3333&quot;</span>, <span class="stringliteral">&quot;Vigilante&quot;</span>,  -3.0,  3.0},</div>
+<div class="line">  {<span class="stringliteral">&quot;81AAE026&quot;</span>,       <span class="stringliteral">&quot;4444&quot;</span>, <span class="stringliteral">&quot;Secretaria&quot;</span>,  2.0,  3.0},</div>
+<div class="line">  {<span class="stringliteral">&quot;8C810FE3&quot;</span>,       <span class="stringliteral">&quot;5555&quot;</span>, <span class="stringliteral">&quot;Gerente&quot;</span>,    -1.2,  0.9},</div>
 <div class="line">}</div>
 </div><!-- fragment -->
 <p>Usuarios que se escriben en la EEPROM la primera vez. </p>
 <p>Cada perfil tiene sus propios límites de PMV, así que la misma temperatura puede encender el ventilador para un usuario y no para otro.</p>
-<dl class="section warning"><dt>Atención</dt><dd>Si se cambia un UID o una clave, también hay que cambiar <a class="el" href="#ga37bfa35d99e5151f9fc03b0ac6fb1778" title="Indica que la EEPROM ya tiene los usuarios.">EEPROM_MARCA</a>; si no, el Arduino sigue usando los datos viejos de la EEPROM. </dd></dl>
+<p>Perfiles (la tabla de PMV va de -1.94 a 1.08):</p><ul>
+<li>Supervisor y Gerente: rangos amplios; con el salón a 22–28 °C no activan nada.</li>
+<li>Operario: pmvAlto muy bajo (trabajo físico, siente calor); enciende el ventilador por encima de unos 22 °C.</li>
+<li>Vigilante: -3 a 3, fuera de la tabla; nunca activa ventilador ni servo.</li>
+<li>Secretaria: pmvBajo muy alto (siente frío); mueve el servo siempre.</li>
+</ul>
+<dl class="section warning"><dt>Atención</dt><dd>Si se cambia un UID o una clave, también hay que cambiar <a class="el" href="#ga37bfa35d99e5151f9fc03b0ac6fb1778" title="Indica que la EEPROM ya tiene los usuarios (cámbiela al editar USUARIOS).">EEPROM_MARCA</a>; si no, el Arduino sigue usando los datos viejos de la EEPROM. </dd></dl>
 
-<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00120">120</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00141">141</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
 
 </div>
 </div>
@@ -193,14 +202,32 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="struct_usuario.html">Usuario</a> usuario</td>
+          <td class="memname"><a class="el" href="structUsuario.html">Usuario</a> usuario</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p><a class="el" href="struct_usuario.html" title="Datos de un usuario: tarjeta, clave, perfil y sus límites de PMV.">Usuario</a> de la tarjeta leída. </p>
+<p><a class="el" href="structUsuario.html" title="Datos de un usuario: tarjeta, clave, perfil y sus límites de PMV.">Usuario</a> de la tarjeta leída en ESPERA_TARJETA (primera persona). </p>
 
-<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00127">127</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00150">150</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+<a id="ga00767c587ea0c41c30422cd6352d84c3" name="ga00767c587ea0c41c30422cd6352d84c3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga00767c587ea0c41c30422cd6352d84c3">&#9670;&#160;</a></span>idxUsuario</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int idxUsuario = -1</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Posición de <a class="el" href="#ga3cb957ac6c5dcedebff294399d4dcf85" title="Usuario de la tarjeta leída en ESPERA_TARJETA (primera persona).">usuario</a> en la EEPROM. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00151">151</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
 
 </div>
 </div>
@@ -218,7 +245,7 @@ Variables</h2></td></tr>
 
 <p>Dígitos escritos hasta ahora (máximo 4). </p>
 
-<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00128">128</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00152">152</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
 
 </div>
 </div>
@@ -236,7 +263,7 @@ Variables</h2></td></tr>
 
 <p>Claves erradas seguidas; con 3 se pasa a BLOQUEO. </p>
 
-<p class="definition">Definición en la línea <a class="el" href="_confort_termico_8ino_source.html#l00129">129</a> del archivo <a class="el" href="_confort_termico_8ino_source.html">ConfortTermico.ino</a>.</p>
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00153">153</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
 
 </div>
 </div>
@@ -253,7 +280,7 @@ Variables</h2></td></tr>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

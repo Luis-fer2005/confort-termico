@@ -3,12 +3,12 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Sistema de Confort Térmico: Temas</title>
+<title>Sistema de Confort Térmico: Topics</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
-<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -35,47 +35,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Generado por Doxygen 1.18.0 -->
+<!-- Generado por Doxygen 1.15.0 -->
 <script type="text/javascript">
-let searchBox = new SearchBox("searchBox", "search/",'.html');
+var searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded', codefold.init);
-</script>
-<script type="application/json" id="doxygen-config">
-{
-  "relPath": "",
-  "generateTreeView": true,
-  "searchEngine": true,
-  "serverBasedSearch": false,
-  "disableIndex": false,
-  "dynamicMenus": true,
-  "fullSidebar": false
-}
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<div id="main-nav-mobile">
-<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
-<label class="main-menu-btn" for="main-menu-state">
-<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
-<span id="searchBoxPos1"></span>
-</div>
-</div><!-- main-nav-mobile -->
-<div id="main-nav">
-  <ul class="sm sm-dox" id="main-menu">
-    <li id="searchBoxPos2">
-        <div id="MSearchBox" class="MSearchBoxInactive">
-        <span class="left">
-          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
-          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"/>
-          </span><span class="right">
-            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
-          </span>
-        </div>
-    </li>
-  </ul>
-</div><!-- main-nav -->
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Buscar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -83,16 +58,20 @@ document.addEventListener('DOMContentLoaded', codefold.init);
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" class="ui-resizable-handle">
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded',() => { initNavTree('topics.html','',''); });
+$(function(){initNavTree('topics.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow">
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -110,20 +89,21 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('topics.html','
 </div>
 
 <div class="header">
-  <div class="headertitle"><div class="title">Temas</div></div>
+  <div class="headertitle"><div class="title">Topics</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock">Esta es la lista de todos los temas con breves descripciones:</div><div class="directory">
+<div class="textblock">Here is a list of all topics with brief descriptions:</div><div class="directory">
 <table class="directory">
-<tr id="row_0_" class="even"><td class="entry"><span class="spacer">&#160;</span><a class="el" href="group__pines.html" target="_self">Pines y configuración</a></td><td class="desc">Conexiones de cada componente al Arduino Mega </td></tr>
-<tr id="row_1_" class="odd"><td class="entry"><span class="spacer">&#160;</span><a class="el" href="group__objetos.html" target="_self">Objetos de los periféricos</a></td><td class="desc">Instancias de las librerías de sensores, actuadores e interfaz </td></tr>
-<tr id="row_2_" class="even"><td class="entry"><span class="spacer">&#160;</span><a class="el" href="group__usuarios.html" target="_self">Usuarios y EEPROM</a></td><td class="desc">Perfiles de usuario guardados en la memoria EEPROM </td></tr>
-<tr id="row_3_" class="odd"><td class="entry"><span class="spacer">&#160;</span><a class="el" href="group__confort.html" target="_self">Sensores y cálculo del PMV</a></td><td class="desc">Lecturas del ambiente y estimación del confort térmico </td></tr>
-<tr id="row_4_" class="even"><td class="entry"><span class="spacer">&#160;</span><a class="el" href="group__fsm.html" target="_self">Máquina de estados (StateMachineLib)</a></td><td class="desc">Estados, entradas y transiciones del sistema </td></tr>
-<tr id="row_5_" class="odd"><td class="entry"><span class="spacer">&#160;</span><a class="el" href="group__tareas.html" target="_self">Tareas asíncronas (AsyncTaskLib)</a></td><td class="desc">Temporizaciones sin delay(): el programa nunca se bloquea </td></tr>
-<tr id="row_6_" class="even"><td class="entry"><span class="spacer">&#160;</span><a class="el" href="group__auxiliares.html" target="_self">Funciones auxiliares</a></td><td class="desc">Utilidades para LCD, LED, temporizadores, EEPROM y PMV </td></tr>
-<tr id="row_7_" class="odd"><td class="entry"><span class="spacer">&#160;</span><a class="el" href="group__salidas.html" target="_self">Funciones de salida de la máquina</a></td><td class="desc">Acciones que se ejecutan al entrar o salir de cada estado </td></tr>
-<tr id="row_8_" class="even"><td class="entry"><span class="spacer">&#160;</span><a class="el" href="group__entradas.html" target="_self">Lectura de entradas</a></td><td class="desc">Funciones que convierten la tarjeta, el teclado y los sensores en una <a class="el" href="group__fsm.html#ga080a822f0093973313bd644e517a5090" title="Entradas que provocan las transiciones.">Input</a> </td></tr>
+<tr id="row_0_" class="even"><td class="entry"><span style="width:16px;display:inline-block;">&#160;</span><a class="el" href="group__pines.html" target="_self">Pines y configuración</a></td><td class="desc">Conexiones de cada componente al Arduino Mega </td></tr>
+<tr id="row_1_" class="odd"><td class="entry"><span style="width:16px;display:inline-block;">&#160;</span><a class="el" href="group__objetos.html" target="_self">Objetos de los periféricos</a></td><td class="desc">Instancias de las librerías de sensores, actuadores e interfaz </td></tr>
+<tr id="row_2_" class="even"><td class="entry"><span style="width:16px;display:inline-block;">&#160;</span><a class="el" href="group__usuarios.html" target="_self">Usuarios y EEPROM</a></td><td class="desc">Perfiles de usuario guardados en la memoria EEPROM </td></tr>
+<tr id="row_3_" class="odd"><td class="entry"><span style="width:16px;display:inline-block;">&#160;</span><a class="el" href="group__ocupacion.html" target="_self">Ocupación de la sala (varias personas)</a></td><td class="desc">Quién está dentro y con qué límites de PMV se regula </td></tr>
+<tr id="row_4_" class="even"><td class="entry"><span style="width:16px;display:inline-block;">&#160;</span><a class="el" href="group__confort.html" target="_self">Sensores y cálculo del PMV</a></td><td class="desc">Lecturas del ambiente y estimación del confort térmico </td></tr>
+<tr id="row_5_" class="odd"><td class="entry"><span style="width:16px;display:inline-block;">&#160;</span><a class="el" href="group__fsm.html" target="_self">Máquina de estados (StateMachineLib)</a></td><td class="desc">Estados, entradas y transiciones del sistema </td></tr>
+<tr id="row_6_" class="even"><td class="entry"><span style="width:16px;display:inline-block;">&#160;</span><a class="el" href="group__tareas.html" target="_self">Tareas asíncronas (AsyncTaskLib)</a></td><td class="desc">Temporizaciones sin delay(): el programa nunca se bloquea </td></tr>
+<tr id="row_7_" class="odd"><td class="entry"><span style="width:16px;display:inline-block;">&#160;</span><a class="el" href="group__auxiliares.html" target="_self">Funciones auxiliares</a></td><td class="desc">Utilidades para LCD, LED, temporizadores, EEPROM y PMV </td></tr>
+<tr id="row_8_" class="even"><td class="entry"><span style="width:16px;display:inline-block;">&#160;</span><a class="el" href="group__salidas.html" target="_self">Funciones de salida de la máquina</a></td><td class="desc">Acciones que se ejecutan al entrar o salir de cada estado </td></tr>
+<tr id="row_9_" class="odd"><td class="entry"><span style="width:16px;display:inline-block;">&#160;</span><a class="el" href="group__entradas.html" target="_self">Lectura de entradas</a></td><td class="desc">Funciones que convierten la tarjeta, el teclado y los sensores en una <a class="el" href="group__fsm.html#ga080a822f0093973313bd644e517a5090" title="Entradas que provocan las transiciones.">Input</a> </td></tr>
 </table>
 </div><!-- directory -->
 </div><!-- contents -->
@@ -132,7 +112,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('topics.html','
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

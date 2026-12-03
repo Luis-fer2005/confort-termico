@@ -7,6 +7,7 @@ var group__pines =
     [ "LED_OFF", "group__pines.html#ga80700bb63bd56ebabbb4728aa433fd29", null ],
     [ "BUZZER", "group__pines.html#ga145103118f6d9d1129aa4509cf214a13", null ],
     [ "HALL_PIN", "group__pines.html#ga820b6b8369fe8a5102e352fd4bf670c9", null ],
+    [ "HALL_IMAN", "group__pines.html#gadce6540ade4a51af1119bbabe41abe03", null ],
     [ "RELAY_PIN", "group__pines.html#ga5c2c8c24f2085fc8445d70fa9b89eef3", null ],
     [ "SERVOMOTOR_PIN", "group__pines.html#gadc06022b9cf1e36284603e2e8222043a", null ],
     [ "DHTPIN", "group__pines.html#ga757bb4e2bff6148de6ef3989b32a0126", null ],

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['🚀_20cómo_20usarlo_0',['🚀 Cómo usarlo',['../index.html#autotoc_md4',1,'']]]
+  ['📖_20sobre_20el_20proyecto_0',['📖 Sobre el proyecto',['../index.html#autotoc_md1',1,'']]]
 ];

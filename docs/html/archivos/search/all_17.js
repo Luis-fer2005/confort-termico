@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['🧰_20componentes_0',['🧰 Componentes',['../index.html#autotoc_md3',1,'']]]
+  ['🚀_20cómo_20usarlo_0',['🚀 Cómo usarlo',['../index.html#autotoc_md4',1,'']]]
 ];

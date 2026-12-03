@@ -1,0 +1,492 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Sistema de Confort Térmico: Ocupación de la sala (varias personas)</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Sistema de Confort Térmico<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Control de acceso con RFID y confort térmico con Arduino Mega 2560</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Buscar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('group__ocupacion.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Ocupación de la sala (varias personas) </div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Quién está dentro y con qué límites de PMV se regula.  
+<a href="#details">Más...</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funciones</h2></td></tr>
+<tr class="memitem:gabd5e9556d46c960b4762f3355cae5711" id="r_gabd5e9556d46c960b4762f3355cae5711"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gabd5e9556d46c960b4762f3355cae5711">calcularLimites</a> ()</td></tr>
+<tr class="memdesc:gabd5e9556d46c960b4762f3355cae5711"><td class="mdescLeft">&#160;</td><td class="mdescRight">Recalcula <a class="el" href="#ga9e0b0ab81f7980a3b562bf709e9a9361" title="Promedio de pmvBajo de los presentes.">limiteBajo</a> y <a class="el" href="#gae37d4d67e052e5b5dc34c56501dbb664" title="Promedio de pmvAlto de los presentes.">limiteAlto</a> como el promedio de los presentes.  <br /></td></tr>
+<tr class="memitem:ga0436bb19f7bb8eb9ba32ce780217f19d" id="r_ga0436bb19f7bb8eb9ba32ce780217f19d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0436bb19f7bb8eb9ba32ce780217f19d">marcarEntrada</a> (int i)</td></tr>
+<tr class="memdesc:ga0436bb19f7bb8eb9ba32ce780217f19d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registra que una persona entró y recalcula los límites.  <br /></td></tr>
+<tr class="memitem:ga70beaf8b284094878dd80a6acca81a57" id="r_ga70beaf8b284094878dd80a6acca81a57"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga70beaf8b284094878dd80a6acca81a57">marcarSalida</a> (int i)</td></tr>
+<tr class="memdesc:ga70beaf8b284094878dd80a6acca81a57"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registra que una persona salió y recalcula los límites.  <br /></td></tr>
+<tr class="memitem:ga662edf074091700a6c614ebbb9bc3a91" id="r_ga662edf074091700a6c614ebbb9bc3a91"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga662edf074091700a6c614ebbb9bc3a91">vaciarSala</a> ()</td></tr>
+<tr class="memdesc:ga662edf074091700a6c614ebbb9bc3a91"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deja la sala vacía (tecla 'D' o alarma atendida).  <br /></td></tr>
+<tr class="memitem:ga7fd7108c9d5535aabd7319c8c0420cd0" id="r_ga7fd7108c9d5535aabd7319c8c0420cd0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7fd7108c9d5535aabd7319c8c0420cd0">mostrarIngreso</a> ()</td></tr>
+<tr class="memdesc:ga7fd7108c9d5535aabd7319c8c0420cd0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Muestra en el LCD la pantalla de clave de la persona que está entrando.  <br /></td></tr>
+<tr class="memitem:gaa208debc99bdc7b0239ebb529232b3ed" id="r_gaa208debc99bdc7b0239ebb529232b3ed"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa208debc99bdc7b0239ebb529232b3ed">terminarIngreso</a> ()</td></tr>
+<tr class="memdesc:gaa208debc99bdc7b0239ebb529232b3ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Termina el ingreso de la persona nueva (aceptada o rechazada).  <br /></td></tr>
+<tr class="memitem:ga9afab5933ff32cf3338edaa7256b312f" id="r_ga9afab5933ff32cf3338edaa7256b312f"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga9afab5933ff32cf3338edaa7256b312f">atenderSala</a> ()</td></tr>
+<tr class="memdesc:ga9afab5933ff32cf3338edaa7256b312f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Atiende la tarjeta y el teclado mientras la sala está ocupada.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:ga7ca500b4cdecf42959a1cb2e3acd2151" id="r_ga7ca500b4cdecf42959a1cb2e3acd2151"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7ca500b4cdecf42959a1cb2e3acd2151">presente</a> [<a class="el" href="group__usuarios.html#gab11501e61381e82b6d8c497b80e40f8c">NUM_USUARIOS</a>] = {false}</td></tr>
+<tr class="memdesc:ga7ca500b4cdecf42959a1cb2e3acd2151"><td class="mdescLeft">&#160;</td><td class="mdescRight">true si el usuario i está dentro  <br /></td></tr>
+<tr class="memitem:ga56b0228c00ba309d550ed68f36d30cf0" id="r_ga56b0228c00ba309d550ed68f36d30cf0"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga56b0228c00ba309d550ed68f36d30cf0">personasDentro</a> = 0</td></tr>
+<tr class="memdesc:ga56b0228c00ba309d550ed68f36d30cf0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cantidad de personas dentro.  <br /></td></tr>
+<tr class="memitem:ga9e0b0ab81f7980a3b562bf709e9a9361" id="r_ga9e0b0ab81f7980a3b562bf709e9a9361"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga9e0b0ab81f7980a3b562bf709e9a9361">limiteBajo</a> = 0</td></tr>
+<tr class="memdesc:ga9e0b0ab81f7980a3b562bf709e9a9361"><td class="mdescLeft">&#160;</td><td class="mdescRight">Promedio de pmvBajo de los presentes.  <br /></td></tr>
+<tr class="memitem:gae37d4d67e052e5b5dc34c56501dbb664" id="r_gae37d4d67e052e5b5dc34c56501dbb664"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae37d4d67e052e5b5dc34c56501dbb664">limiteAlto</a> = 0</td></tr>
+<tr class="memdesc:gae37d4d67e052e5b5dc34c56501dbb664"><td class="mdescLeft">&#160;</td><td class="mdescRight">Promedio de pmvAlto de los presentes.  <br /></td></tr>
+<tr class="memitem:gae68e5f85fba896df9cdca4daa3615d3b" id="r_gae68e5f85fba896df9cdca4daa3615d3b"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae68e5f85fba896df9cdca4daa3615d3b">idxNuevo</a> = -1</td></tr>
+<tr class="memdesc:gae68e5f85fba896df9cdca4daa3615d3b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Persona que está escribiendo su clave con la sala ocupada (-1 = nadie).  <br /></td></tr>
+<tr class="memitem:ga6e3b56a04a1cc4a502950f2f8f745951" id="r_ga6e3b56a04a1cc4a502950f2f8f745951"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structUsuario.html">Usuario</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga6e3b56a04a1cc4a502950f2f8f745951">nuevo</a></td></tr>
+<tr class="memdesc:ga6e3b56a04a1cc4a502950f2f8f745951"><td class="mdescLeft">&#160;</td><td class="mdescRight">Datos de esa persona.  <br /></td></tr>
+<tr class="memitem:gaefeb3d2a9d50f2c13867ec783154e578" id="r_gaefeb3d2a9d50f2c13867ec783154e578"><td class="memItemLeft" align="right" valign="top">String&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaefeb3d2a9d50f2c13867ec783154e578">claveNuevo</a> = &quot;&quot;</td></tr>
+<tr class="memdesc:gaefeb3d2a9d50f2c13867ec783154e578"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dígitos que lleva escritos.  <br /></td></tr>
+<tr class="memitem:gae9c3baf9b233c38ac97e8b9797f9d993" id="r_gae9c3baf9b233c38ac97e8b9797f9d993"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae9c3baf9b233c38ac97e8b9797f9d993">intentosNuevo</a> = 0</td></tr>
+<tr class="memdesc:gae9c3baf9b233c38ac97e8b9797f9d993"><td class="mdescLeft">&#160;</td><td class="mdescRight">Claves erradas de esa persona.  <br /></td></tr>
+<tr class="memitem:gac36af8043221e74d313f6339b860c32c" id="r_gac36af8043221e74d313f6339b860c32c"><td class="memItemLeft" align="right" valign="top">String&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gac36af8043221e74d313f6339b860c32c">despedida</a> = &quot;&quot;</td></tr>
+<tr class="memdesc:gac36af8043221e74d313f6339b860c32c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mensaje a mostrar al quedar la sala vacía.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descripción detallada</h2>
+<p>Quién está dentro y con qué límites de PMV se regula. </p>
+<ul>
+<li>La primera persona entra por ESPERA_TARJETA -&gt; ESPERA_CLAVE -&gt; MONITOR.</li>
+<li>Con la sala ocupada, quien llega pasa su tarjeta en MONITOR, PMV_ALTO o PMV_BAJO y escribe su clave allí mismo: la regulación no se detiene. Si la cancela ('D'), se equivoca 3 veces o pasan 20 s, solo se rechaza a esa persona; los que ya están dentro siguen igual.</li>
+<li>Quien está dentro y pasa su tarjeta, sale (sin clave).</li>
+<li>La tecla 'D' (sin nadie escribiendo clave) desocupa la sala.</li>
+<li>Al atender la alarma con '#' se considera la sala evacuada.</li>
+</ul>
+<p>Los límites de regulación (<a class="el" href="#ga9e0b0ab81f7980a3b562bf709e9a9361" title="Promedio de pmvBajo de los presentes.">limiteBajo</a>, <a class="el" href="#gae37d4d67e052e5b5dc34c56501dbb664" title="Promedio de pmvAlto de los presentes.">limiteAlto</a>) son el promedio de los límites de las personas presentes. Así no se agregan estados ni transiciones a la máquina.</p>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentación de funciones</h2>
+<a id="gabd5e9556d46c960b4762f3355cae5711" name="gabd5e9556d46c960b4762f3355cae5711"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gabd5e9556d46c960b4762f3355cae5711">&#9670;&#160;</a></span>calcularLimites()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void calcularLimites </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Recalcula <a class="el" href="#ga9e0b0ab81f7980a3b562bf709e9a9361" title="Promedio de pmvBajo de los presentes.">limiteBajo</a> y <a class="el" href="#gae37d4d67e052e5b5dc34c56501dbb664" title="Promedio de pmvAlto de los presentes.">limiteAlto</a> como el promedio de los presentes. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00423">423</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+<a id="ga0436bb19f7bb8eb9ba32ce780217f19d" name="ga0436bb19f7bb8eb9ba32ce780217f19d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0436bb19f7bb8eb9ba32ce780217f19d">&#9670;&#160;</a></span>marcarEntrada()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void marcarEntrada </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>i</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Registra que una persona entró y recalcula los límites. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">i</td><td>Posición del usuario. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00443">443</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+<a id="ga70beaf8b284094878dd80a6acca81a57" name="ga70beaf8b284094878dd80a6acca81a57"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga70beaf8b284094878dd80a6acca81a57">&#9670;&#160;</a></span>marcarSalida()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void marcarSalida </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>i</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Registra que una persona salió y recalcula los límites. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">i</td><td>Posición del usuario. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00454">454</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+<a id="ga662edf074091700a6c614ebbb9bc3a91" name="ga662edf074091700a6c614ebbb9bc3a91"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga662edf074091700a6c614ebbb9bc3a91">&#9670;&#160;</a></span>vaciarSala()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void vaciarSala </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Deja la sala vacía (tecla 'D' o alarma atendida). </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00462">462</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+<a id="ga7fd7108c9d5535aabd7319c8c0420cd0" name="ga7fd7108c9d5535aabd7319c8c0420cd0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga7fd7108c9d5535aabd7319c8c0420cd0">&#9670;&#160;</a></span>mostrarIngreso()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void mostrarIngreso </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Muestra en el LCD la pantalla de clave de la persona que está entrando. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00469">469</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+<a id="gaa208debc99bdc7b0239ebb529232b3ed" name="gaa208debc99bdc7b0239ebb529232b3ed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa208debc99bdc7b0239ebb529232b3ed">&#9670;&#160;</a></span>terminarIngreso()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void terminarIngreso </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Termina el ingreso de la persona nueva (aceptada o rechazada). </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00476">476</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+<a id="ga9afab5933ff32cf3338edaa7256b312f" name="ga9afab5933ff32cf3338edaa7256b312f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9afab5933ff32cf3338edaa7256b312f">&#9670;&#160;</a></span>atenderSala()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool atenderSala </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Atiende la tarjeta y el teclado mientras la sala está ocupada. </p>
+<p>Se llama en MONITOR, PMV_ALTO y PMV_BAJO, así la regulación continúa mientras las personas entran y salen:</p><ul>
+<li>Si alguien está escribiendo su clave: dígitos, '*' borra, 'D' cancela su ingreso y '#' la comprueba (3 errores = acceso denegado).</li>
+<li>Si no: una tarjeta de alguien que está dentro registra su salida; una tarjeta registrada de alguien que está fuera empieza su ingreso; una tarjeta no registrada se rechaza; la tecla 'D' desocupa la sala. <dl class="section return"><dt>Devuelve</dt><dd>true si la sala quedó vacía (hay que volver a ESPERA_TARJETA). </dd></dl>
+</li>
+</ul>
+
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00495">495</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+<a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Documentación de variables</h2>
+<a id="ga7ca500b4cdecf42959a1cb2e3acd2151" name="ga7ca500b4cdecf42959a1cb2e3acd2151"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga7ca500b4cdecf42959a1cb2e3acd2151">&#9670;&#160;</a></span>presente</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool presente[<a class="el" href="group__usuarios.html#gab11501e61381e82b6d8c497b80e40f8c">NUM_USUARIOS</a>] = {false}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>true si el usuario i está dentro </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00175">175</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+<a id="ga56b0228c00ba309d550ed68f36d30cf0" name="ga56b0228c00ba309d550ed68f36d30cf0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga56b0228c00ba309d550ed68f36d30cf0">&#9670;&#160;</a></span>personasDentro</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int personasDentro = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cantidad de personas dentro. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00176">176</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+<a id="ga9e0b0ab81f7980a3b562bf709e9a9361" name="ga9e0b0ab81f7980a3b562bf709e9a9361"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9e0b0ab81f7980a3b562bf709e9a9361">&#9670;&#160;</a></span>limiteBajo</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float limiteBajo = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Promedio de pmvBajo de los presentes. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00177">177</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+<a id="gae37d4d67e052e5b5dc34c56501dbb664" name="gae37d4d67e052e5b5dc34c56501dbb664"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gae37d4d67e052e5b5dc34c56501dbb664">&#9670;&#160;</a></span>limiteAlto</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float limiteAlto = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Promedio de pmvAlto de los presentes. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00178">178</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+<a id="gae68e5f85fba896df9cdca4daa3615d3b" name="gae68e5f85fba896df9cdca4daa3615d3b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gae68e5f85fba896df9cdca4daa3615d3b">&#9670;&#160;</a></span>idxNuevo</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int idxNuevo = -1</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Persona que está escribiendo su clave con la sala ocupada (-1 = nadie). </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00179">179</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+<a id="ga6e3b56a04a1cc4a502950f2f8f745951" name="ga6e3b56a04a1cc4a502950f2f8f745951"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6e3b56a04a1cc4a502950f2f8f745951">&#9670;&#160;</a></span>nuevo</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structUsuario.html">Usuario</a> nuevo</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Datos de esa persona. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00180">180</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+<a id="gaefeb3d2a9d50f2c13867ec783154e578" name="gaefeb3d2a9d50f2c13867ec783154e578"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaefeb3d2a9d50f2c13867ec783154e578">&#9670;&#160;</a></span>claveNuevo</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">String claveNuevo = &quot;&quot;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Dígitos que lleva escritos. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00181">181</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+<a id="gae9c3baf9b233c38ac97e8b9797f9d993" name="gae9c3baf9b233c38ac97e8b9797f9d993"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gae9c3baf9b233c38ac97e8b9797f9d993">&#9670;&#160;</a></span>intentosNuevo</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int intentosNuevo = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Claves erradas de esa persona. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00182">182</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+<a id="gac36af8043221e74d313f6339b860c32c" name="gac36af8043221e74d313f6339b860c32c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gac36af8043221e74d313f6339b860c32c">&#9670;&#160;</a></span>despedida</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">String despedida = &quot;&quot;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Mensaje a mostrar al quedar la sala vacía. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ConfortTermico_8ino_source.html#l00183">183</a> del archivo <a class="el" href="ConfortTermico_8ino_source.html">ConfortTermico.ino</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>
